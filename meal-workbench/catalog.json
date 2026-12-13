@@ -1,0 +1,1131 @@
+{
+  "version": 1,
+  "foods": [
+    {
+      "id": "egg",
+      "name": "Egg, large",
+      "category": "Breakfast",
+      "serving": "1 large",
+      "cal": 72,
+      "protein": 6.3,
+      "fiber": 0,
+      "freeze": false,
+      "source": "Generic reference estimate; not individually verified against USDA or a product label."
+    },
+    {
+      "id": "eggwhite",
+      "name": "Egg whites",
+      "category": "Breakfast",
+      "serving": "100 g",
+      "cal": 52,
+      "protein": 10.9,
+      "fiber": 0,
+      "freeze": true,
+      "source": "Generic reference estimate; not individually verified against USDA or a product label."
+    },
+    {
+      "id": "oats",
+      "name": "Steel-cut oats, dry",
+      "category": "Breakfast",
+      "serving": "40 g",
+      "cal": 150,
+      "protein": 5,
+      "fiber": 4,
+      "freeze": true,
+      "source": "Generic reference estimate; not individually verified against USDA or a product label."
+    },
+    {
+      "id": "oatcooked",
+      "name": "Oatmeal, plain cooked",
+      "category": "Breakfast",
+      "serving": "1 cup",
+      "cal": 166,
+      "protein": 6,
+      "fiber": 4,
+      "freeze": true,
+      "source": "Generic reference estimate; not individually verified against USDA or a product label."
+    },
+    {
+      "id": "hashbrown",
+      "name": "Hash browns, plain",
+      "category": "Breakfast",
+      "serving": "100 g",
+      "cal": 150,
+      "protein": 2,
+      "fiber": 2,
+      "freeze": true,
+      "source": "Generic reference estimate; not individually verified against USDA or a product label."
+    },
+    {
+      "id": "ham",
+      "name": "Lean ham",
+      "category": "Protein",
+      "serving": "2 oz",
+      "cal": 70,
+      "protein": 10,
+      "fiber": 0,
+      "freeze": true,
+      "source": "Generic reference estimate; not individually verified against USDA or a product label."
+    },
+    {
+      "id": "chicken",
+      "name": "Chicken breast, skinless",
+      "category": "Protein",
+      "serving": "6 oz cooked",
+      "cal": 281,
+      "protein": 52.7,
+      "fiber": 0,
+      "freeze": true,
+      "source": "Generic reference estimate; not individually verified against USDA or a product label."
+    },
+    {
+      "id": "thigh",
+      "name": "Chicken thigh, skinless",
+      "category": "Protein",
+      "serving": "6 oz cooked",
+      "cal": 305,
+      "protein": 42,
+      "fiber": 0,
+      "freeze": true,
+      "source": "Generic reference estimate; not individually verified against USDA or a product label."
+    },
+    {
+      "id": "porkloin",
+      "name": "Pork tenderloin",
+      "category": "Protein",
+      "serving": "6 oz cooked",
+      "cal": 243,
+      "protein": 44,
+      "fiber": 0,
+      "freeze": true,
+      "source": "Generic reference estimate; not individually verified against USDA or a product label."
+    },
+    {
+      "id": "shrimp",
+      "name": "Shrimp",
+      "category": "Protein",
+      "serving": "6 oz cooked",
+      "cal": 170,
+      "protein": 40,
+      "fiber": 0,
+      "freeze": true,
+      "source": "Generic reference estimate; not individually verified against USDA or a product label."
+    },
+    {
+      "id": "salmon",
+      "name": "Salmon",
+      "category": "Protein",
+      "serving": "6 oz cooked",
+      "cal": 350,
+      "protein": 37,
+      "fiber": 0,
+      "freeze": true,
+      "source": "Generic reference estimate; not individually verified against USDA or a product label."
+    },
+    {
+      "id": "cod",
+      "name": "Cod",
+      "category": "Protein",
+      "serving": "6 oz cooked",
+      "cal": 151,
+      "protein": 34,
+      "fiber": 0,
+      "freeze": true,
+      "source": "Generic reference estimate; not individually verified against USDA or a product label."
+    },
+    {
+      "id": "tuna",
+      "name": "Tuna in water, drained",
+      "category": "Protein",
+      "serving": "5 oz drained",
+      "cal": 164,
+      "protein": 36,
+      "fiber": 0,
+      "freeze": false,
+      "source": "Generic reference estimate; not individually verified against USDA or a product label."
+    },
+    {
+      "id": "turkey",
+      "name": "Ground turkey, 93% lean",
+      "category": "Ingredients",
+      "serving": "4 oz raw",
+      "cal": 170,
+      "protein": 22,
+      "fiber": 0,
+      "freeze": true,
+      "source": "Generic reference estimate; not individually verified against USDA or a product label."
+    },
+    {
+      "id": "pork",
+      "name": "Ground pork, generic",
+      "category": "Ingredients",
+      "serving": "4 oz raw",
+      "cal": 260,
+      "protein": 19,
+      "fiber": 0,
+      "freeze": true,
+      "source": "Generic reference estimate; not individually verified against USDA or a product label."
+    },
+    {
+      "id": "rice",
+      "name": "White rice",
+      "category": "Sides",
+      "serving": "1 cup cooked",
+      "cal": 205,
+      "protein": 4.3,
+      "fiber": 0.6,
+      "freeze": true,
+      "source": "Generic reference estimate; not individually verified against USDA or a product label."
+    },
+    {
+      "id": "brownrice",
+      "name": "Brown rice",
+      "category": "Sides",
+      "serving": "1 cup cooked",
+      "cal": 216,
+      "protein": 5,
+      "fiber": 3.5,
+      "freeze": true,
+      "source": "Generic reference estimate; not individually verified against USDA or a product label."
+    },
+    {
+      "id": "potato",
+      "name": "Potato, plain raw",
+      "category": "Ingredients",
+      "serving": "100 g",
+      "cal": 77,
+      "protein": 2,
+      "fiber": 2.2,
+      "freeze": false,
+      "source": "Generic reference estimate; not individually verified against USDA or a product label."
+    },
+    {
+      "id": "baked",
+      "name": "Baked potato with skin",
+      "category": "Sides",
+      "serving": "200 g cooked",
+      "cal": 186,
+      "protein": 5,
+      "fiber": 4.4,
+      "freeze": true,
+      "source": "Generic reference estimate; not individually verified against USDA or a product label."
+    },
+    {
+      "id": "sweetpotato",
+      "name": "Sweet potato",
+      "category": "Sides",
+      "serving": "200 g baked",
+      "cal": 180,
+      "protein": 4,
+      "fiber": 6.6,
+      "freeze": true,
+      "source": "Generic reference estimate; not individually verified against USDA or a product label."
+    },
+    {
+      "id": "lentils",
+      "name": "Lentils",
+      "category": "Sides",
+      "serving": "1 cup cooked",
+      "cal": 230,
+      "protein": 18,
+      "fiber": 15.6,
+      "freeze": true,
+      "source": "Generic reference estimate; not individually verified against USDA or a product label."
+    },
+    {
+      "id": "pinto",
+      "name": "Pinto beans",
+      "category": "Sides",
+      "serving": "1 cup cooked/drained",
+      "cal": 245,
+      "protein": 15,
+      "fiber": 15,
+      "freeze": true,
+      "source": "Generic reference estimate; not individually verified against USDA or a product label."
+    },
+    {
+      "id": "blackbeans",
+      "name": "Black beans",
+      "category": "Sides",
+      "serving": "1 cup cooked/drained",
+      "cal": 227,
+      "protein": 15,
+      "fiber": 15,
+      "freeze": true,
+      "source": "Generic reference estimate; not individually verified against USDA or a product label."
+    },
+    {
+      "id": "chickpeas",
+      "name": "Chickpeas",
+      "category": "Sides",
+      "serving": "1 cup cooked/drained",
+      "cal": 269,
+      "protein": 14.5,
+      "fiber": 12.5,
+      "freeze": true,
+      "source": "Generic reference estimate; not individually verified against USDA or a product label."
+    },
+    {
+      "id": "quinoa",
+      "name": "Quinoa",
+      "category": "Sides",
+      "serving": "1 cup cooked",
+      "cal": 222,
+      "protein": 8,
+      "fiber": 5,
+      "freeze": true,
+      "source": "Generic reference estimate; not individually verified against USDA or a product label."
+    },
+    {
+      "id": "noodles",
+      "name": "Rice noodles",
+      "category": "Sides",
+      "serving": "1 cup cooked",
+      "cal": 192,
+      "protein": 1.6,
+      "fiber": 1.8,
+      "freeze": true,
+      "source": "Generic reference estimate; not individually verified against USDA or a product label."
+    },
+    {
+      "id": "broccoli",
+      "name": "Broccoli",
+      "category": "Vegetables",
+      "serving": "1 cup cooked",
+      "cal": 55,
+      "protein": 3.7,
+      "fiber": 5,
+      "freeze": true,
+      "source": "Generic reference estimate; not individually verified against USDA or a product label."
+    },
+    {
+      "id": "peas",
+      "name": "Green peas",
+      "category": "Vegetables",
+      "serving": "1 cup cooked",
+      "cal": 134,
+      "protein": 8.6,
+      "fiber": 8.8,
+      "freeze": true,
+      "source": "Generic reference estimate; not individually verified against USDA or a product label."
+    },
+    {
+      "id": "spinach",
+      "name": "Spinach",
+      "category": "Vegetables",
+      "serving": "1 cup cooked",
+      "cal": 41,
+      "protein": 5.3,
+      "fiber": 4.3,
+      "freeze": true,
+      "source": "Generic reference estimate; not individually verified against USDA or a product label."
+    },
+    {
+      "id": "carrot",
+      "name": "Carrot",
+      "category": "Vegetables",
+      "serving": "1 medium",
+      "cal": 25,
+      "protein": 0.6,
+      "fiber": 1.7,
+      "freeze": true,
+      "source": "Generic reference estimate; not individually verified against USDA or a product label."
+    },
+    {
+      "id": "corn",
+      "name": "Corn kernels",
+      "category": "Vegetables",
+      "serving": "1 cup",
+      "cal": 143,
+      "protein": 5,
+      "fiber": 3.6,
+      "freeze": true,
+      "source": "Generic reference estimate; not individually verified against USDA or a product label."
+    },
+    {
+      "id": "cauliflower",
+      "name": "Cauliflower",
+      "category": "Vegetables",
+      "serving": "1 cup cooked",
+      "cal": 29,
+      "protein": 2.3,
+      "fiber": 2.9,
+      "freeze": true,
+      "source": "Generic reference estimate; not individually verified against USDA or a product label."
+    },
+    {
+      "id": "greenbeans",
+      "name": "Green beans",
+      "category": "Vegetables",
+      "serving": "1 cup cooked",
+      "cal": 44,
+      "protein": 2.4,
+      "fiber": 4,
+      "freeze": true,
+      "source": "Generic reference estimate; not individually verified against USDA or a product label."
+    },
+    {
+      "id": "brussels",
+      "name": "Brussels sprouts",
+      "category": "Vegetables",
+      "serving": "1 cup cooked",
+      "cal": 56,
+      "protein": 4,
+      "fiber": 4,
+      "freeze": true,
+      "source": "Generic reference estimate; not individually verified against USDA or a product label."
+    },
+    {
+      "id": "cabbage",
+      "name": "Cabbage",
+      "category": "Vegetables",
+      "serving": "1 cup cooked",
+      "cal": 35,
+      "protein": 2,
+      "fiber": 3,
+      "freeze": true,
+      "source": "Generic reference estimate; not individually verified against USDA or a product label."
+    },
+    {
+      "id": "pepper",
+      "name": "Bell pepper",
+      "category": "Vegetables",
+      "serving": "1 medium",
+      "cal": 31,
+      "protein": 1,
+      "fiber": 2.5,
+      "freeze": true,
+      "source": "Generic reference estimate; not individually verified against USDA or a product label."
+    },
+    {
+      "id": "onion",
+      "name": "Onion",
+      "category": "Ingredients",
+      "serving": "1 medium",
+      "cal": 44,
+      "protein": 1.2,
+      "fiber": 1.9,
+      "freeze": true,
+      "source": "Generic reference estimate; not individually verified against USDA or a product label."
+    },
+    {
+      "id": "garlic",
+      "name": "Garlic",
+      "category": "Ingredients",
+      "serving": "1 clove",
+      "cal": 4.5,
+      "protein": 0.2,
+      "fiber": 0.1,
+      "freeze": true,
+      "source": "Generic reference estimate; not individually verified against USDA or a product label."
+    },
+    {
+      "id": "crushed",
+      "name": "Crushed tomatoes",
+      "category": "Ingredients",
+      "serving": "100 g canned",
+      "cal": 32,
+      "protein": 1.6,
+      "fiber": 1.9,
+      "freeze": true,
+      "source": "Generic reference estimate; not individually verified against USDA or a product label."
+    },
+    {
+      "id": "diced",
+      "name": "Diced tomatoes",
+      "category": "Ingredients",
+      "serving": "100 g canned",
+      "cal": 22,
+      "protein": 1.1,
+      "fiber": 1.2,
+      "freeze": true,
+      "source": "Generic reference estimate; not individually verified against USDA or a product label."
+    },
+    {
+      "id": "sauce",
+      "name": "Tomato sauce",
+      "category": "Ingredients",
+      "serving": "100 g canned",
+      "cal": 29,
+      "protein": 1.3,
+      "fiber": 1.5,
+      "freeze": true,
+      "source": "Generic reference estimate; not individually verified against USDA or a product label."
+    },
+    {
+      "id": "paste",
+      "name": "Tomato paste",
+      "category": "Ingredients",
+      "serving": "1 tbsp",
+      "cal": 13,
+      "protein": 0.7,
+      "fiber": 0.7,
+      "freeze": true,
+      "source": "Generic reference estimate; not individually verified against USDA or a product label."
+    },
+    {
+      "id": "soy",
+      "name": "Unsweetened soy milk",
+      "category": "Drinks & snacks",
+      "serving": "1 cup",
+      "cal": 80,
+      "protein": 7,
+      "fiber": 2,
+      "freeze": false,
+      "source": "Generic reference estimate; not individually verified against USDA or a product label."
+    },
+    {
+      "id": "yogurt",
+      "name": "Plain nonfat Greek yogurt",
+      "category": "Drinks & snacks",
+      "serving": "1 cup",
+      "cal": 130,
+      "protein": 23,
+      "fiber": 0,
+      "freeze": false,
+      "source": "Generic reference estimate; not individually verified against USDA or a product label."
+    },
+    {
+      "id": "whey",
+      "name": "Whey powder, generic",
+      "category": "Drinks & snacks",
+      "serving": "1 scoop (30 g)",
+      "cal": 120,
+      "protein": 24,
+      "fiber": 0,
+      "freeze": false,
+      "source": "Generic reference estimate; not individually verified against USDA or a product label."
+    },
+    {
+      "id": "cottage",
+      "name": "Low-fat cottage cheese",
+      "category": "Drinks & snacks",
+      "serving": "1/2 cup",
+      "cal": 90,
+      "protein": 12,
+      "fiber": 0,
+      "freeze": false,
+      "source": "Generic reference estimate; not individually verified against USDA or a product label."
+    },
+    {
+      "id": "apple",
+      "name": "Apple",
+      "category": "Drinks & snacks",
+      "serving": "1 medium",
+      "cal": 95,
+      "protein": 0.5,
+      "fiber": 4.4,
+      "freeze": false,
+      "source": "Generic reference estimate; not individually verified against USDA or a product label."
+    },
+    {
+      "id": "banana",
+      "name": "Banana",
+      "category": "Drinks & snacks",
+      "serving": "1 medium",
+      "cal": 105,
+      "protein": 1.3,
+      "fiber": 3.1,
+      "freeze": false,
+      "source": "Generic reference estimate; not individually verified against USDA or a product label."
+    },
+    {
+      "id": "orange",
+      "name": "Orange",
+      "category": "Drinks & snacks",
+      "serving": "1 medium",
+      "cal": 62,
+      "protein": 1.2,
+      "fiber": 3.1,
+      "freeze": false,
+      "source": "Generic reference estimate; not individually verified against USDA or a product label."
+    },
+    {
+      "id": "berries",
+      "name": "Blueberries",
+      "category": "Drinks & snacks",
+      "serving": "1 cup",
+      "cal": 84,
+      "protein": 1.1,
+      "fiber": 3.6,
+      "freeze": true,
+      "source": "Generic reference estimate; not individually verified against USDA or a product label."
+    },
+    {
+      "id": "popcorn",
+      "name": "Air-popped popcorn",
+      "category": "Drinks & snacks",
+      "serving": "3 cups",
+      "cal": 93,
+      "protein": 3,
+      "fiber": 3.5,
+      "freeze": false,
+      "source": "Generic reference estimate; not individually verified against USDA or a product label."
+    },
+    {
+      "id": "almonds",
+      "name": "Almonds",
+      "category": "Drinks & snacks",
+      "serving": "1 oz",
+      "cal": 164,
+      "protein": 6,
+      "fiber": 3.5,
+      "freeze": false,
+      "source": "Generic reference estimate; not individually verified against USDA or a product label."
+    },
+    {
+      "id": "pb",
+      "name": "Peanut butter",
+      "category": "Drinks & snacks",
+      "serving": "1 tbsp",
+      "cal": 95,
+      "protein": 4,
+      "fiber": 1,
+      "freeze": false,
+      "source": "Generic reference estimate; not individually verified against USDA or a product label."
+    },
+    {
+      "id": "cheddar",
+      "name": "Cheddar",
+      "category": "Ingredients",
+      "serving": "1 oz",
+      "cal": 114,
+      "protein": 7,
+      "fiber": 0,
+      "freeze": false,
+      "source": "Generic reference estimate; not individually verified against USDA or a product label."
+    },
+    {
+      "id": "butter",
+      "name": "Butter",
+      "category": "Ingredients",
+      "serving": "1 tbsp",
+      "cal": 102,
+      "protein": 0.1,
+      "fiber": 0,
+      "freeze": false,
+      "source": "Generic reference estimate; not individually verified against USDA or a product label."
+    },
+    {
+      "id": "oil",
+      "name": "Olive oil",
+      "category": "Ingredients",
+      "serving": "1 tsp",
+      "cal": 40,
+      "protein": 0,
+      "fiber": 0,
+      "freeze": false,
+      "source": "Generic reference estimate; not individually verified against USDA or a product label."
+    },
+    {
+      "id": "maple",
+      "name": "Maple syrup",
+      "category": "Ingredients",
+      "serving": "1 tbsp",
+      "cal": 52,
+      "protein": 0,
+      "fiber": 0,
+      "freeze": false,
+      "source": "Generic reference estimate; not individually verified against USDA or a product label."
+    },
+    {
+      "id": "spices",
+      "name": "Ground spice blend",
+      "category": "Ingredients",
+      "serving": "1 tsp",
+      "cal": 7,
+      "protein": 0.3,
+      "fiber": 0.4,
+      "freeze": false,
+      "source": "Generic reference estimate; not individually verified against USDA or a product label."
+    },
+    {
+      "id": "bagel",
+      "name": "Plain bagel",
+      "category": "Breakfast",
+      "serving": "1 medium (100 g)",
+      "cal": 275,
+      "protein": 10,
+      "fiber": 2,
+      "freeze": false,
+      "source": "Generic reference estimate; not individually verified against USDA or a product label."
+    }
+  ],
+  "recipes": [
+    {
+      "id": "mash",
+      "name": "Lighter mashed potatoes",
+      "category": "Sides",
+      "yield": 3,
+      "serving": "1/3 batch (~1.5 cups)",
+      "freeze": true,
+      "items": [
+        [
+          "potato",
+          9.072
+        ],
+        [
+          "soy",
+          0.5
+        ],
+        [
+          "yogurt",
+          0.5
+        ],
+        [
+          "butter",
+          1
+        ],
+        [
+          "spices",
+          0.5
+        ]
+      ],
+      "notes": "2 lb edible raw potatoes assumed; peeling may reduce yield. Yogurt included; salt and pepper to taste. Approximate volume.",
+      "steps": [
+        "Peel and cut potatoes into chunks. Simmer in salted water until very tender.",
+        "Drain and steam dry for 1–2 minutes. Mash hot by hand.",
+        "Add butter and seasonings, gradually add warm soy milk, then fold in yogurt."
+      ],
+      "amounts": [
+        "2 lb potatoes",
+        "1/2 cup soy milk",
+        "1/2 cup Greek yogurt",
+        "1 tbsp butter",
+        "1/2 tsp garlic powder"
+      ]
+    },
+    {
+      "id": "chili",
+      "name": "Turkey-pork ancho chili",
+      "category": "Main dishes",
+      "yield": 7,
+      "serving": "1/7 batch",
+      "freeze": true,
+      "items": [
+        [
+          "turkey",
+          4
+        ],
+        [
+          "pork",
+          4
+        ],
+        [
+          "onion",
+          1
+        ],
+        [
+          "garlic",
+          4
+        ],
+        [
+          "paste",
+          2
+        ],
+        [
+          "crushed",
+          7.94
+        ],
+        [
+          "diced",
+          4.11
+        ],
+        [
+          "sauce",
+          2.27
+        ],
+        [
+          "pinto",
+          3
+        ],
+        [
+          "spices",
+          14
+        ]
+      ],
+      "notes": "Assumes 93% lean turkey, generic ground pork, 3 cups drained beans, no corn, all meat fat retained. Actual drained fat and cooked yield vary. Water and salt as needed.",
+      "steps": [
+        "Brown pork and turkey with onion; add garlic, tomato paste and spices.",
+        "Stir in tomatoes, sauce, beans and water as needed.",
+        "Simmer uncovered 35–45 minutes; divide into seven equal portions."
+      ],
+      "amounts": [
+        "1 lb ground turkey",
+        "1 lb ground pork",
+        "1 medium onion",
+        "4 garlic cloves",
+        "2 tbsp tomato paste",
+        "28 oz crushed tomatoes",
+        "14.5 oz diced tomatoes",
+        "8 oz tomato sauce",
+        "2 cans beans (~3 cups drained)",
+        "~14 tsp mixed chili powders, cumin, paprika, oregano and pepper"
+      ]
+    },
+    {
+      "id": "egg-rice",
+      "name": "Egg and spinach rice skillet",
+      "category": "Main dishes",
+      "yield": 1,
+      "serving": "1 skillet",
+      "freeze": false,
+      "items": [
+        [
+          "egg",
+          2
+        ],
+        [
+          "rice",
+          1.25
+        ],
+        [
+          "spinach",
+          0.75
+        ],
+        [
+          "oil",
+          1
+        ]
+      ],
+      "notes": "Uses midpoint of original rice/spinach range; cooked spinach volume assumed.",
+      "steps": [
+        "Cook spinach until excess moisture evaporates.",
+        "Add oil and cooked rice; heat thoroughly.",
+        "Scramble eggs in skillet, combine, season and serve hot."
+      ]
+    },
+    {
+      "id": "turkey-rice",
+      "name": "Ground turkey spinach rice skillet",
+      "category": "Main dishes",
+      "yield": 4,
+      "serving": "1/4 batch",
+      "freeze": true,
+      "items": [
+        [
+          "turkey",
+          4
+        ],
+        [
+          "rice",
+          3
+        ],
+        [
+          "carrot",
+          1
+        ],
+        [
+          "peas",
+          0.75
+        ],
+        [
+          "spinach",
+          0.75
+        ],
+        [
+          "oil",
+          2
+        ],
+        [
+          "spices",
+          3
+        ]
+      ],
+      "notes": "93% lean turkey; four portions; 3/4 cup cooked spinach assumed.",
+      "steps": [
+        "Brown turkey, add carrot and seasonings.",
+        "Add a little water, cover briefly, then add spinach and peas.",
+        "Stir in cooked rice and heat thoroughly."
+      ]
+    },
+    {
+      "id": "mild-beans",
+      "name": "Mild bean and rice skillet",
+      "category": "Main dishes",
+      "yield": 2,
+      "serving": "1/2 batch",
+      "freeze": true,
+      "items": [
+        [
+          "rice",
+          1.5
+        ],
+        [
+          "pinto",
+          1.5
+        ],
+        [
+          "carrot",
+          1
+        ],
+        [
+          "peas",
+          0.5
+        ],
+        [
+          "oil",
+          2
+        ],
+        [
+          "spices",
+          2.25
+        ]
+      ],
+      "notes": "One can beans assumed to yield 1.5 cups drained; peas selected.",
+      "steps": [
+        "Soften carrot in oil and a splash of water.",
+        "Add spices, drained beans and water; mash some beans.",
+        "Add peas and cooked rice; heat thoroughly."
+      ]
+    },
+    {
+      "id": "smoky-beans",
+      "name": "Smoky pinto beans and rice",
+      "category": "Main dishes",
+      "yield": 3,
+      "serving": "1/3 batch",
+      "freeze": true,
+      "items": [
+        [
+          "rice",
+          2
+        ],
+        [
+          "pinto",
+          1.5
+        ],
+        [
+          "onion",
+          1
+        ],
+        [
+          "garlic",
+          4
+        ],
+        [
+          "oil",
+          3
+        ],
+        [
+          "spices",
+          3.75
+        ],
+        [
+          "cheddar",
+          2
+        ],
+        [
+          "yogurt",
+          0.15625
+        ]
+      ],
+      "notes": "Includes cheese and yogurt toppings; assumes 2 oz shredded cheddar and 2.5 tbsp yogurt. Freeze base separately from toppings if preferred.",
+      "steps": [
+        "Brown onion in oil, add garlic and spices.",
+        "Add beans and a little broth, then stir in cooked rice and heat thoroughly.",
+        "Finish with cheese and yogurt."
+      ]
+    },
+    {
+      "id": "sausage",
+      "name": "Mild breakfast sausage patties",
+      "category": "Breakfast",
+      "yield": 6,
+      "serving": "1 patty",
+      "freeze": true,
+      "items": [
+        [
+          "pork",
+          4
+        ],
+        [
+          "spices",
+          1.75
+        ]
+      ],
+      "notes": "Generic ground pork estimate before fat loss; sage, thyme and marjoram; salt and water as needed.",
+      "steps": [
+        "Mix pork gently with seasonings and a little cold water.",
+        "Shape six patties and cook until centers reach 160°F."
+      ]
+    },
+    {
+      "id": "shake",
+      "name": "Whey and soy milk shake",
+      "category": "Drinks & snacks",
+      "yield": 1,
+      "serving": "1 shake",
+      "freeze": false,
+      "items": [
+        [
+          "whey",
+          1
+        ],
+        [
+          "soy",
+          1
+        ]
+      ],
+      "notes": "Generic powder and milk values; replace with label values when available.",
+      "steps": [
+        "Blend or shake until smooth."
+      ]
+    },
+    {
+      "id": "oat-apple",
+      "name": "Apple-maple steel-cut oatmeal (example)",
+      "category": "Breakfast",
+      "yield": 4,
+      "serving": "1/4 batch (measure yield)",
+      "freeze": true,
+      "items": [
+        [
+          "oats",
+          4
+        ],
+        [
+          "apple",
+          2
+        ],
+        [
+          "maple",
+          2
+        ],
+        [
+          "butter",
+          1
+        ]
+      ],
+      "notes": "Example only, NOT a recovered original recipe. Assumes 160 g dry oats, two apples, two tablespoons syrup and one tablespoon butter. Water as needed. Measure finished volume before calling a portion one cup.",
+      "steps": [
+        "Cook oats in water according to package.",
+        "Dice apples and brown gently in butter with maple syrup.",
+        "Combine, cool promptly, and divide into four equal portions."
+      ]
+    },
+    {
+      "id": "eggbite",
+      "name": "Ham and vegetable egg bites (example)",
+      "category": "Breakfast",
+      "yield": 6,
+      "serving": "1 bite",
+      "freeze": true,
+      "items": [
+        [
+          "egg",
+          6
+        ],
+        [
+          "ham",
+          2
+        ],
+        [
+          "onion",
+          0.5
+        ],
+        [
+          "pepper",
+          1
+        ]
+      ],
+      "notes": "Example only; original ingredient weights unavailable. No added oil included.",
+      "steps": [
+        "Dice ham and vegetables, whisk eggs and combine.",
+        "Divide among six greased or nonstick muffin cups. Bake at 350°F until set and centers reach 160°F."
+      ]
+    }
+  ],
+  "meals": [
+    {
+      "name": "Chicken, mash and broccoli",
+      "items": [
+        [
+          "chicken",
+          1
+        ],
+        [
+          "mash",
+          1
+        ],
+        [
+          "broccoli",
+          1
+        ]
+      ]
+    },
+    {
+      "name": "Chicken rice bowl",
+      "items": [
+        [
+          "chicken",
+          1
+        ],
+        [
+          "rice",
+          1
+        ],
+        [
+          "broccoli",
+          1
+        ]
+      ]
+    },
+    {
+      "name": "Chili and rice",
+      "items": [
+        [
+          "chili",
+          1
+        ],
+        [
+          "rice",
+          0.5
+        ]
+      ]
+    },
+    {
+      "name": "Oatmeal and egg bites",
+      "items": [
+        [
+          "oat-apple",
+          1
+        ],
+        [
+          "eggbite",
+          2
+        ]
+      ]
+    },
+    {
+      "name": "Shake and apple",
+      "items": [
+        [
+          "shake",
+          1
+        ],
+        [
+          "apple",
+          1
+        ]
+      ]
+    },
+    {
+      "name": "Salmon and sweet potato",
+      "items": [
+        [
+          "salmon",
+          1
+        ],
+        [
+          "sweetpotato",
+          1
+        ],
+        [
+          "greenbeans",
+          1
+        ]
+      ]
+    }
+  ]
+}

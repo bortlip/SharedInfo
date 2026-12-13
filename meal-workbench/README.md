@@ -1,0 +1,14 @@
+# MealWorkbench
+A dependency-free static food catalog, recipe calculator, meal assembler and daily planner.
+
+## Use
+Open the published site at https://bortlip.github.io/SharedInfo/meal-workbench/ .
+Set personal calorie and protein targets in Settings. Choose foods or meal combinations, adjust portions and mark items eaten. Recipe scaling supports a measured cooked batch weight and reports nutrition per 100 g. Print catalog, prep reference or individual recipes.
+
+## Data
+catalog.json holds 59 base foods, 10 recipes and six meal combinations. A recipe ingredient pair is [food id, number of that food's declared serving units]. Recipe totals sum the ingredients, then divide by the chosen yield. All base nutrition numbers are generic estimates, not individually verified USDA records. Replace with documented values from USDA FoodData Central (https://fdc.nal.usda.gov/) or actual product labels before relying on precise counts. Volume-based yields, meat leanness, draining losses and brand differences are uncertain. Oatmeal and egg bites are illustrative recipes, not verified originals. Fiber estimates are included, not complete micronutrient data.
+
+The published catalog contains generic food and recipe facts, not personal goals, logs or pantry inventories. Personal targets, plans, consumption snapshots, favorites, custom foods and saved meals live in browser localStorage. No external scripts, analytics, server or account. Export/import JSON for backups or cross-device transfer. Browser storage is not encrypted and may be cleared. Other scripts on the same origin could access it; do not store sensitive information.
+
+## Development
+Serve this directory over HTTP (e.g. python -m http.server 8000); opening index.html directly from disk may prevent JSON fetch or module imports. Run node test.mjs for nutrition and state tests. No build step.
