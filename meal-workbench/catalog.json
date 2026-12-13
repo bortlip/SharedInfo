@@ -649,6 +649,325 @@
       "fiber": 2,
       "freeze": false,
       "source": "Generic reference estimate; not individually verified against USDA or a product label."
+    },
+    {
+      "id": "rolled-oats",
+      "name": "Rolled oats, dry",
+      "category": "Ingredients",
+      "serving": "1/2 cup (40 g)",
+      "cal": 150,
+      "protein": 5,
+      "fiber": 4,
+      "freeze": false,
+      "source": "Generic reference estimate; verify with USDA or product label."
+    },
+    {
+      "id": "raw-chicken",
+      "name": "Chicken breast, raw skinless",
+      "category": "Ingredients",
+      "serving": "4 oz raw",
+      "cal": 136,
+      "protein": 25.5,
+      "fiber": 0,
+      "freeze": false,
+      "source": "Generic reference estimate; verify with USDA or product label."
+    },
+    {
+      "id": "raw-flounder",
+      "name": "Flounder, raw",
+      "category": "Ingredients",
+      "serving": "4 oz raw",
+      "cal": 80,
+      "protein": 14,
+      "fiber": 0,
+      "freeze": false,
+      "source": "Generic reference estimate; verify with USDA or product label."
+    },
+    {
+      "id": "dry-noodles",
+      "name": "Rice noodles, dry",
+      "category": "Ingredients",
+      "serving": "100 g",
+      "cal": 364,
+      "protein": 6,
+      "fiber": 1.6,
+      "freeze": false,
+      "source": "Generic reference estimate; verify with USDA or product label."
+    },
+    {
+      "id": "dry-rice",
+      "name": "White rice, dry",
+      "category": "Ingredients",
+      "serving": "100 g",
+      "cal": 365,
+      "protein": 7.1,
+      "fiber": 1.3,
+      "freeze": false,
+      "source": "Generic reference estimate; verify with USDA or product label."
+    },
+    {
+      "id": "cooked-turkey",
+      "name": "Ground turkey, cooked 93% lean",
+      "category": "Ingredients",
+      "serving": "100 g cooked",
+      "cal": 203,
+      "protein": 27,
+      "fiber": 0,
+      "freeze": false,
+      "source": "Generic reference estimate; verify with USDA or product label."
+    },
+    {
+      "id": "beef85",
+      "name": "Ground beef, 85% lean",
+      "category": "Ingredients",
+      "serving": "4 oz raw",
+      "cal": 240,
+      "protein": 21,
+      "fiber": 0,
+      "freeze": false,
+      "source": "Generic reference estimate; verify with USDA or product label."
+    },
+    {
+      "id": "turkey-sausage",
+      "name": "Turkey sausage, generic",
+      "category": "Ingredients",
+      "serving": "4 oz",
+      "cal": 180,
+      "protein": 20,
+      "fiber": 0,
+      "freeze": false,
+      "source": "Generic reference estimate; verify with USDA or product label."
+    },
+    {
+      "id": "pork-sausage-cooked",
+      "name": "Pork breakfast sausage, cooked",
+      "category": "Ingredients",
+      "serving": "100 g cooked",
+      "cal": 339,
+      "protein": 19,
+      "fiber": 0,
+      "freeze": false,
+      "source": "Generic reference estimate; verify with USDA or product label."
+    },
+    {
+      "id": "fresh-spinach",
+      "name": "Spinach, raw",
+      "category": "Ingredients",
+      "serving": "1 cup (30 g)",
+      "cal": 7,
+      "protein": 0.86,
+      "fiber": 0.7,
+      "freeze": false,
+      "source": "Generic reference estimate; verify with USDA or product label."
+    },
+    {
+      "id": "mushrooms",
+      "name": "Mushrooms, raw",
+      "category": "Ingredients",
+      "serving": "100 g",
+      "cal": 22,
+      "protein": 3.1,
+      "fiber": 1,
+      "freeze": false,
+      "source": "Generic reference estimate; verify with USDA or product label."
+    },
+    {
+      "id": "raw-broccoli",
+      "name": "Broccoli, raw florets",
+      "category": "Ingredients",
+      "serving": "1 cup (91 g)",
+      "cal": 31,
+      "protein": 2.6,
+      "fiber": 2.4,
+      "freeze": false,
+      "source": "Generic reference estimate; verify with USDA or product label."
+    },
+    {
+      "id": "raw-cabbage",
+      "name": "Cabbage, raw chopped",
+      "category": "Ingredients",
+      "serving": "1 cup",
+      "cal": 22,
+      "protein": 1.1,
+      "fiber": 2.2,
+      "freeze": false,
+      "source": "Generic reference estimate; verify with USDA or product label."
+    },
+    {
+      "id": "carrot-weight",
+      "name": "Carrots, raw",
+      "category": "Ingredients",
+      "serving": "100 g",
+      "cal": 41,
+      "protein": 0.9,
+      "fiber": 2.8,
+      "freeze": false,
+      "source": "Generic reference estimate; verify with USDA or product label."
+    },
+    {
+      "id": "honey",
+      "name": "Honey",
+      "category": "Ingredients",
+      "serving": "1 tsp",
+      "cal": 21,
+      "protein": 0,
+      "fiber": 0,
+      "freeze": false,
+      "source": "Generic reference estimate; verify with USDA or product label."
+    },
+    {
+      "id": "brown-sugar",
+      "name": "Brown sugar",
+      "category": "Ingredients",
+      "serving": "1 tsp packed",
+      "cal": 17,
+      "protein": 0,
+      "fiber": 0,
+      "freeze": false,
+      "source": "Generic reference estimate; verify with USDA or product label."
+    },
+    {
+      "id": "coconut",
+      "name": "Unsweetened coconut flakes",
+      "category": "Ingredients",
+      "serving": "1 oz",
+      "cal": 187,
+      "protein": 2,
+      "fiber": 4.6,
+      "freeze": false,
+      "source": "Generic reference estimate; verify with USDA or product label."
+    },
+    {
+      "id": "cranberries",
+      "name": "Sweetened dried cranberries",
+      "category": "Ingredients",
+      "serving": "1/4 cup",
+      "cal": 123,
+      "protein": 0,
+      "fiber": 2,
+      "freeze": false,
+      "source": "Generic reference estimate; verify with USDA or product label."
+    },
+    {
+      "id": "sliced-almonds",
+      "name": "Sliced almonds",
+      "category": "Ingredients",
+      "serving": "1/4 cup (23 g)",
+      "cal": 133,
+      "protein": 4.9,
+      "fiber": 2.9,
+      "freeze": false,
+      "source": "Generic reference estimate; verify with USDA or product label."
+    },
+    {
+      "id": "stock",
+      "name": "Chicken stock, generic",
+      "category": "Ingredients",
+      "serving": "1 cup",
+      "cal": 30,
+      "protein": 3,
+      "fiber": 0,
+      "freeze": false,
+      "source": "Generic reference estimate; verify with USDA or product label."
+    },
+    {
+      "id": "soy-sauce",
+      "name": "Soy sauce",
+      "category": "Ingredients",
+      "serving": "1 tbsp",
+      "cal": 10,
+      "protein": 1.3,
+      "fiber": 0,
+      "freeze": false,
+      "source": "Generic reference estimate; verify with USDA or product label."
+    },
+    {
+      "id": "chili-oil",
+      "name": "Chili crisp, generic",
+      "category": "Ingredients",
+      "serving": "1 tsp",
+      "cal": 35,
+      "protein": 0,
+      "fiber": 0,
+      "freeze": false,
+      "source": "Generic reference estimate; verify with USDA or product label."
+    },
+    {
+      "id": "chili-sauce",
+      "name": "Chili garlic sauce",
+      "category": "Ingredients",
+      "serving": "1 tsp",
+      "cal": 5,
+      "protein": 0,
+      "fiber": 0,
+      "freeze": false,
+      "source": "Generic reference estimate; verify with USDA or product label."
+    },
+    {
+      "id": "cornstarch",
+      "name": "Cornstarch",
+      "category": "Ingredients",
+      "serving": "1 tsp",
+      "cal": 10,
+      "protein": 0,
+      "fiber": 0,
+      "freeze": false,
+      "source": "Generic reference estimate; verify with USDA or product label."
+    },
+    {
+      "id": "lemon",
+      "name": "Lemon or lime juice",
+      "category": "Ingredients",
+      "serving": "1 tbsp",
+      "cal": 4,
+      "protein": 0,
+      "fiber": 0.1,
+      "freeze": false,
+      "source": "Generic reference estimate; verify with USDA or product label."
+    },
+    {
+      "id": "raw-pepper",
+      "name": "Bell pepper, chopped",
+      "category": "Ingredients",
+      "serving": "1/2 cup",
+      "cal": 15,
+      "protein": 0.5,
+      "fiber": 1.3,
+      "freeze": false,
+      "source": "Generic reference estimate; verify with USDA or product label."
+    },
+    {
+      "id": "raw-onion",
+      "name": "Onion, chopped",
+      "category": "Ingredients",
+      "serving": "1/4 cup",
+      "cal": 16,
+      "protein": 0.4,
+      "fiber": 0.7,
+      "freeze": false,
+      "source": "Generic reference estimate; verify with USDA or product label."
+    },
+    {
+      "id": "cooked-chicken-cup",
+      "name": "Chicken breast, cooked chopped",
+      "category": "Ingredients",
+      "serving": "1 cup (140 g)",
+      "cal": 231,
+      "protein": 43.4,
+      "fiber": 0,
+      "freeze": false,
+      "source": "Generic reference estimate; verify with USDA or product label."
+    },
+    {
+      "id": "roast-mixed",
+      "name": "Roast chicken, meat and skin",
+      "category": "Ingredients",
+      "serving": "6 oz edible cooked",
+      "cal": 406,
+      "protein": 46,
+      "fiber": 0,
+      "freeze": false,
+      "source": "Generic reference estimate; verify with USDA or product label."
     }
   ],
   "recipes": [
@@ -974,35 +1293,40 @@
     },
     {
       "id": "oat-apple",
-      "name": "Apple-maple steel-cut oatmeal (example)",
+      "name": "Cinnamon-maple apple steel-cut oats",
       "category": "Breakfast",
-      "yield": 4,
-      "serving": "1/4 batch (measure yield)",
-      "freeze": true,
+      "yield": 3,
+      "serving": "1/3 batch (~1 cup; measure)",
       "items": [
         [
-          "oats",
-          4
+          "oatcooked",
+          2
         ],
         [
           "apple",
-          2
-        ],
-        [
-          "maple",
-          2
+          1
         ],
         [
           "butter",
-          1
+          0.3333333333333333
+        ],
+        [
+          "maple",
+          0.5
+        ],
+        [
+          "spices",
+          0.25
         ]
       ],
-      "notes": "Example only, NOT a recovered original recipe. Assumes 160 g dry oats, two apples, two tablespoons syrup and one tablespoon butter. Water as needed. Measure finished volume before calling a portion one cup.",
+      "notes": "Recovered fruit mix-in recipe. Uses 1.5 tsp maple syrup (range 1–2). Three portions assumes ~3 cups finished; measure actual volume or weigh batch. Cooked oats concentration varies.",
       "steps": [
-        "Cook oats in water according to package.",
-        "Dice apples and brown gently in butter with maple syrup.",
-        "Combine, cool promptly, and divide into four equal portions."
-      ]
+        "Cook steel-cut oats in water.",
+        "Brown diced apple in butter with maple syrup and cinnamon for 8–12 minutes.",
+        "Combine with two cups cooked oats; chill promptly and freeze in measured portions."
+      ],
+      "source": "maple_fruit_steel_cut_oats_one_page.html",
+      "freeze": true
     },
     {
       "id": "eggbite",
@@ -1034,6 +1358,1130 @@
         "Dice ham and vegetables, whisk eggs and combine.",
         "Divide among six greased or nonstick muffin cups. Bake at 350°F until set and centers reach 160°F."
       ]
+    },
+    {
+      "id": "oat-blueberry",
+      "name": "Maple-blueberry steel-cut oats",
+      "category": "Breakfast",
+      "yield": 3,
+      "serving": "1/3 batch (~0.8–1 cup)",
+      "items": [
+        [
+          "oatcooked",
+          2
+        ],
+        [
+          "berries",
+          0.6
+        ],
+        [
+          "maple",
+          0.5
+        ]
+      ],
+      "notes": "Uses 0.6 cup blueberries and 1.5 tsp syrup. Three equal portions; actual volume varies.",
+      "steps": [
+        "Simmer blueberries and syrup for 3–5 minutes or fold berries in whole.",
+        "Mix with cooked oats and portion promptly."
+      ],
+      "source": "maple_fruit_steel_cut_oats_one_page.html",
+      "freeze": true
+    },
+    {
+      "id": "cinnamon-apples",
+      "name": "Freezer cinnamon apples",
+      "category": "Sides",
+      "yield": 7,
+      "serving": "1/7 batch (~1/2 cup)",
+      "items": [
+        [
+          "apple",
+          6
+        ],
+        [
+          "maple",
+          1.5
+        ],
+        [
+          "butter",
+          1
+        ],
+        [
+          "spices",
+          1.5
+        ],
+        [
+          "lemon",
+          1
+        ]
+      ],
+      "notes": "Midpoint of 6–8 blocks; includes optional butter and 1.5 tbsp syrup.",
+      "steps": [
+        "Dice apples; combine with butter, syrup, cinnamon, lemon and a little water.",
+        "Cover and simmer 25–35 minutes until soft; uncover briefly to reduce.",
+        "Chill promptly and freeze in half-cup molds."
+      ],
+      "source": "freezer_cinnamon_apples.html",
+      "freeze": true
+    },
+    {
+      "id": "granola-maple",
+      "name": "Maple-cinnamon cluster granola",
+      "category": "Breakfast",
+      "yield": 18,
+      "serving": "2 tbsp (~1/18 batch)",
+      "items": [
+        [
+          "rolled-oats",
+          4
+        ],
+        [
+          "maple",
+          2
+        ],
+        [
+          "butter",
+          1
+        ],
+        [
+          "eggwhite",
+          0.33
+        ],
+        [
+          "spices",
+          1
+        ]
+      ],
+      "notes": "Assumes 2.25 cups yield, egg white included, optional nuts omitted. Vanilla/salt not counted.",
+      "steps": [
+        "Mix oats, syrup, butter and cinnamon; fold in foamy egg white.",
+        "Press onto parchment and bake at 300°F for 25–35 minutes.",
+        "Cool completely before breaking into clusters; store airtight at room temperature or freeze."
+      ],
+      "source": "maple_cinnamon_granola.html",
+      "freeze": true
+    },
+    {
+      "id": "granola-brown",
+      "name": "Maple-brown sugar granola",
+      "category": "Breakfast",
+      "yield": 48,
+      "serving": "2 tbsp (~1/48 batch)",
+      "items": [
+        [
+          "rolled-oats",
+          6
+        ],
+        [
+          "sliced-almonds",
+          3
+        ],
+        [
+          "coconut",
+          2.25
+        ],
+        [
+          "maple",
+          5.333333333333333
+        ],
+        [
+          "brown-sugar",
+          12
+        ],
+        [
+          "oil",
+          12
+        ],
+        [
+          "eggwhite",
+          0.33
+        ],
+        [
+          "cranberries",
+          3
+        ]
+      ],
+      "notes": "Six-cup yield; coconut 3 oz per cup assumed. Optional vanilla and cinnamon omitted.",
+      "steps": [
+        "Mix oats, almonds and coconut. Warm syrup, sugar and oil; cool slightly and combine.",
+        "Fold in foamy egg white, press onto parchment and bake at 325°F for 30–35 minutes.",
+        "Cool thoroughly, break into clusters and add cranberries."
+      ],
+      "source": "maple_brown_sugar_granola.html",
+      "freeze": true
+    },
+    {
+      "id": "sausage-veggie-bites",
+      "name": "Sausage, vegetable and cottage cheese egg bites",
+      "category": "Breakfast",
+      "yield": 12,
+      "serving": "1 bite (~3/8 cup before baking)",
+      "items": [
+        [
+          "pork-sausage-cooked",
+          2.268
+        ],
+        [
+          "egg",
+          8
+        ],
+        [
+          "cottage",
+          1.5
+        ],
+        [
+          "raw-pepper",
+          1
+        ],
+        [
+          "mushrooms",
+          0.35
+        ],
+        [
+          "raw-onion",
+          1
+        ],
+        [
+          "fresh-spinach",
+          1
+        ],
+        [
+          "spices",
+          0.5
+        ],
+        [
+          "oil",
+          1
+        ]
+      ],
+      "notes": "Assumes half pound is cooked sausage weight (if weighed raw, calories may be lower), 12 bites and 1 tsp oil. Actual yield 11–13.",
+      "steps": [
+        "Sauté pepper, onion, mushrooms and spinach until excess moisture evaporates.",
+        "Blend eggs, cottage cheese and spices; distribute cooked sausage and vegetables among molds.",
+        "Fill molds three-quarters full and bake at 325°F until centers reach 160°F (about 28–38 minutes)."
+      ],
+      "source": "sausage_spinach_veggie_cottage_cheese_egg_bites.html",
+      "freeze": true
+    },
+    {
+      "id": "sausage-sage",
+      "name": "Sage-forward breakfast sausage patties",
+      "category": "Breakfast",
+      "yield": 8,
+      "serving": "1 patty (2 oz raw)",
+      "items": [
+        [
+          "pork",
+          4
+        ],
+        [
+          "spices",
+          3.5
+        ],
+        [
+          "brown-sugar",
+          1.5
+        ]
+      ],
+      "notes": "Includes raw ground pork fat, not adjusted for drippings. Salt and water as needed.",
+      "steps": [
+        "Mix seasonings with cold water and fold into ground pork.",
+        "Chill 2–4 hours; shape eight patties.",
+        "Cook to 160°F."
+      ],
+      "source": "pork_breakfast_sausage_patties.html",
+      "freeze": true
+    },
+    {
+      "id": "fried-rice-cabbage",
+      "name": "Chicken and cabbage fried rice",
+      "category": "Main dishes",
+      "yield": 2,
+      "serving": "1/2 batch",
+      "items": [
+        [
+          "rice",
+          2
+        ],
+        [
+          "raw-cabbage",
+          1.5
+        ],
+        [
+          "cooked-chicken-cup",
+          1.25
+        ],
+        [
+          "oil",
+          4.5
+        ],
+        [
+          "soy-sauce",
+          1.5
+        ]
+      ],
+      "notes": "Midpoint of original ranges; optional egg and butter omitted.",
+      "steps": [
+        "Brown cabbage in oil, add cold cooked rice and let it toast in spots.",
+        "Stir in cooked chicken and soy sauce; heat thoroughly to 165°F."
+      ],
+      "source": "chicken_cabbage_fried_rice_recipe.html",
+      "freeze": true
+    },
+    {
+      "id": "noodles-garlic",
+      "name": "Mild garlic chicken vegetable rice noodles",
+      "category": "Main dishes",
+      "yield": 2,
+      "serving": "1/2 batch",
+      "items": [
+        [
+          "dry-noodles",
+          1.56
+        ],
+        [
+          "cooked-chicken-cup",
+          1.5
+        ],
+        [
+          "fresh-spinach",
+          2
+        ],
+        [
+          "raw-broccoli",
+          1
+        ],
+        [
+          "carrot",
+          1
+        ],
+        [
+          "oil",
+          3.5
+        ],
+        [
+          "garlic",
+          2
+        ],
+        [
+          "soy-sauce",
+          2
+        ],
+        [
+          "stock",
+          0.3333333333333333
+        ],
+        [
+          "honey",
+          1
+        ],
+        [
+          "cornstarch",
+          1
+        ],
+        [
+          "lemon",
+          1
+        ]
+      ],
+      "notes": "5.5 oz dry noodles and 1.5 cups cooked chicken; includes optional sesame oil and cornstarch. Vinegar represented by low-calorie juice proxy.",
+      "steps": [
+        "Cook noodles just tender. Mix sauce.",
+        "Stir-fry carrot and broccoli, add garlic and chicken; simmer with sauce.",
+        "Add spinach and noodles; heat through."
+      ],
+      "source": "chicken_spinach_rice_noodles.html",
+      "freeze": true
+    },
+    {
+      "id": "noodles-chili",
+      "name": "Mild chili-garlic chicken rice noodles",
+      "category": "Main dishes",
+      "yield": 2,
+      "serving": "1/2 batch",
+      "items": [
+        [
+          "dry-noodles",
+          1.56
+        ],
+        [
+          "cooked-chicken-cup",
+          1.5
+        ],
+        [
+          "raw-broccoli",
+          1
+        ],
+        [
+          "carrot",
+          1
+        ],
+        [
+          "fresh-spinach",
+          2
+        ],
+        [
+          "oil",
+          3.5
+        ],
+        [
+          "spices",
+          1
+        ],
+        [
+          "stock",
+          0.3333333333333333
+        ],
+        [
+          "soy-sauce",
+          0.6666666666666666
+        ],
+        [
+          "honey",
+          1
+        ],
+        [
+          "chili-sauce",
+          0.25
+        ],
+        [
+          "cornstarch",
+          1
+        ],
+        [
+          "lemon",
+          0.3333333333333333
+        ]
+      ],
+      "notes": "Midpoint quantities, liquid aminos approximated by soy sauce, sesame oil included, garnish omitted.",
+      "steps": [
+        "Cook noodles. Whisk sauce ingredients.",
+        "Stir-fry vegetables and ginger-garlic paste; add cooked chicken and sauce.",
+        "Wilt spinach, toss with noodles and heat through."
+      ],
+      "source": "mild_chili_garlic_chicken_rice_noodles.html",
+      "freeze": true
+    },
+    {
+      "id": "noodles-spicy",
+      "name": "Spicy garlic-ginger chicken vermicelli",
+      "category": "Main dishes",
+      "yield": 2,
+      "serving": "1/2 batch",
+      "items": [
+        [
+          "raw-chicken",
+          2.5
+        ],
+        [
+          "dry-noodles",
+          1.56
+        ],
+        [
+          "fresh-spinach",
+          3
+        ],
+        [
+          "garlic",
+          2
+        ],
+        [
+          "spices",
+          1.5
+        ],
+        [
+          "oil",
+          4
+        ],
+        [
+          "soy-sauce",
+          2
+        ],
+        [
+          "lemon",
+          1
+        ],
+        [
+          "chili-sauce",
+          1.5
+        ],
+        [
+          "honey",
+          1.5
+        ],
+        [
+          "cornstarch",
+          0.5
+        ]
+      ],
+      "notes": "10 oz raw chicken, 5.5 oz dry noodles; optional sesame oil included, finishing butter omitted.",
+      "steps": [
+        "Cook vermicelli just shy of tender and mix sauce.",
+        "Brown chicken to 165°F; cook garlic, ginger and spinach.",
+        "Return chicken, toss with sauce and noodles."
+      ],
+      "source": "spicy_chicken_rice_vermicelli.html",
+      "freeze": true
+    },
+    {
+      "id": "rice-garlic-ginger",
+      "name": "Garlic-ginger chicken vegetable rice bowl",
+      "category": "Main dishes",
+      "yield": 2,
+      "serving": "1/2 batch",
+      "items": [
+        [
+          "dry-rice",
+          1.23
+        ],
+        [
+          "cooked-chicken-cup",
+          1.5
+        ],
+        [
+          "raw-broccoli",
+          1
+        ],
+        [
+          "carrot",
+          1
+        ],
+        [
+          "fresh-spinach",
+          2
+        ],
+        [
+          "oil",
+          2.5
+        ],
+        [
+          "stock",
+          0.3333333333333333
+        ],
+        [
+          "soy-sauce",
+          0.6666666666666666
+        ],
+        [
+          "spices",
+          1
+        ],
+        [
+          "lemon",
+          0.3333333333333333
+        ],
+        [
+          "honey",
+          1
+        ],
+        [
+          "cornstarch",
+          1
+        ]
+      ],
+      "notes": "2/3 cup dry rice assumed 123 g; midpoint cooked chicken, optional garnish omitted.",
+      "steps": [
+        "Cook rice. Whisk broth and sauce ingredients.",
+        "Stir-fry vegetables; add cooked chicken and sauce.",
+        "Wilt spinach and serve over rice."
+      ],
+      "source": "garlic_ginger_chicken_rice_bowl.html",
+      "freeze": true
+    },
+    {
+      "id": "rice-chili-butter",
+      "name": "Chili garlic butter chicken and rice",
+      "category": "Main dishes",
+      "yield": 1,
+      "serving": "1 large bowl",
+      "items": [
+        [
+          "raw-chicken",
+          1.5
+        ],
+        [
+          "raw-broccoli",
+          1.25
+        ],
+        [
+          "fresh-spinach",
+          1.5
+        ],
+        [
+          "rice",
+          1
+        ],
+        [
+          "oil",
+          1
+        ],
+        [
+          "butter",
+          1
+        ],
+        [
+          "garlic",
+          3
+        ],
+        [
+          "stock",
+          0.5
+        ],
+        [
+          "chili-oil",
+          1.5
+        ],
+        [
+          "cornstarch",
+          0.25
+        ]
+      ],
+      "notes": "Chicken quantity treated as raw; generic chili crisp rather than brand label. Includes optional cornstarch.",
+      "steps": [
+        "Brown chicken to 165°F; remove and steam broccoli.",
+        "Make pan sauce with butter, garlic, stock and cornstarch.",
+        "Add spinach, chicken and rice; heat and finish with chili crisp."
+      ],
+      "source": "chili-garlic-butter-chicken-rice.html",
+      "freeze": true
+    },
+    {
+      "id": "rice-chili-butter-light",
+      "name": "Chili garlic chicken and rice (lighter variation)",
+      "category": "Main dishes",
+      "yield": 1,
+      "serving": "1 bowl",
+      "items": [
+        [
+          "raw-chicken",
+          1.5
+        ],
+        [
+          "raw-broccoli",
+          1.5
+        ],
+        [
+          "fresh-spinach",
+          2
+        ],
+        [
+          "rice",
+          0.75
+        ],
+        [
+          "oil",
+          1
+        ],
+        [
+          "butter",
+          0.3333333333333333
+        ],
+        [
+          "garlic",
+          3
+        ],
+        [
+          "stock",
+          0.5
+        ],
+        [
+          "chili-oil",
+          1
+        ]
+      ],
+      "notes": "New lighter variation, not the original: 1 tsp butter, 3/4 cup rice, 1 tsp chili crisp, extra vegetables.",
+      "steps": [
+        "Prepare as the original chili garlic butter chicken rice bowl, using the reduced butter and rice quantities."
+      ],
+      "source": "Adapted from chili-garlic-butter-chicken-rice.html",
+      "freeze": true
+    },
+    {
+      "id": "turkey-chili-rice",
+      "name": "Chili-garlic turkey basmati rice bowls",
+      "category": "Main dishes",
+      "yield": 2,
+      "serving": "1/2 batch",
+      "items": [
+        [
+          "turkey",
+          2
+        ],
+        [
+          "dry-rice",
+          0.925
+        ],
+        [
+          "raw-broccoli",
+          1.75
+        ],
+        [
+          "onion",
+          0.5
+        ],
+        [
+          "garlic",
+          2
+        ],
+        [
+          "oil",
+          3
+        ],
+        [
+          "chili-sauce",
+          1.5
+        ],
+        [
+          "soy-sauce",
+          1
+        ],
+        [
+          "honey",
+          1
+        ],
+        [
+          "lemon",
+          0.3333333333333333
+        ],
+        [
+          "cornstarch",
+          0.5
+        ]
+      ],
+      "notes": "Two servings selected (original 1–2); 1/2 cup dry basmati assumed 92.5 g.",
+      "steps": [
+        "Cook rice and mix sauce.",
+        "Brown turkey to 165°F, add onion and garlic, then steam broccoli.",
+        "Glaze with sauce and serve over rice."
+      ],
+      "source": "chili_garlic_turkey_rice_bowls.html",
+      "freeze": true
+    },
+    {
+      "id": "turkey-lime-rice",
+      "name": "Southwestern turkey pinto lime rice skillet",
+      "category": "Main dishes",
+      "yield": 6,
+      "serving": "1/6 batch",
+      "items": [
+        [
+          "rice",
+          3.5
+        ],
+        [
+          "cooked-turkey",
+          2.8
+        ],
+        [
+          "corn",
+          1.5
+        ],
+        [
+          "pinto",
+          1.25
+        ],
+        [
+          "onion",
+          0.75
+        ],
+        [
+          "oil",
+          3
+        ],
+        [
+          "spices",
+          3
+        ],
+        [
+          "lemon",
+          1.75
+        ]
+      ],
+      "notes": "Two cups cooked ground turkey assumed 280 g; six servings, midpoint rice/beans; toppings excluded.",
+      "steps": [
+        "Brown onion and corn. Add turkey, beans and spices; mash some beans.",
+        "Add a little broth or water, simmer and fold in rice.",
+        "Finish with lime juice and zest."
+      ],
+      "source": "southwestern-turkey-pinto-lime-rice-skillet.html",
+      "freeze": true
+    },
+    {
+      "id": "turkey-sausage-rice",
+      "name": "Turkey sausage, peppers and rice",
+      "category": "Main dishes",
+      "yield": 2,
+      "serving": "1/2 batch",
+      "items": [
+        [
+          "turkey-sausage",
+          2.5
+        ],
+        [
+          "pepper",
+          2
+        ],
+        [
+          "onion",
+          0.5
+        ],
+        [
+          "garlic",
+          2
+        ],
+        [
+          "oil",
+          2
+        ],
+        [
+          "rice",
+          2
+        ],
+        [
+          "stock",
+          0.75
+        ],
+        [
+          "soy-sauce",
+          0.3333333333333333
+        ],
+        [
+          "chili-sauce",
+          1.5
+        ],
+        [
+          "spices",
+          1.5
+        ],
+        [
+          "butter",
+          0.3333333333333333
+        ],
+        [
+          "cornstarch",
+          1
+        ]
+      ],
+      "notes": "10 oz generic turkey sausage; includes optional butter and starch. Brand label may vary substantially.",
+      "steps": [
+        "Brown sausage; cook peppers, onion and garlic.",
+        "Add spices, broth and sauces, simmer; thicken if desired.",
+        "Return sausage and serve over cooked rice."
+      ],
+      "source": "turkey_sausage_peppers_rice.html",
+      "freeze": true
+    },
+    {
+      "id": "chili-beef",
+      "name": "Turkey and beef ancho chili",
+      "category": "Main dishes",
+      "yield": 12,
+      "serving": "1/12 batch",
+      "items": [
+        [
+          "turkey",
+          10
+        ],
+        [
+          "beef85",
+          4
+        ],
+        [
+          "onion",
+          2
+        ],
+        [
+          "pepper",
+          1
+        ],
+        [
+          "mushrooms",
+          2.268
+        ],
+        [
+          "garlic",
+          6
+        ],
+        [
+          "spices",
+          27.75
+        ],
+        [
+          "paste",
+          4
+        ],
+        [
+          "crushed",
+          15.88
+        ],
+        [
+          "diced",
+          8.22
+        ],
+        [
+          "sauce",
+          2.27
+        ],
+        [
+          "pinto",
+          4.5
+        ]
+      ],
+      "notes": "12 portions from original 10–14; 93% turkey and 85% beef, all fat retained, sauce included, toppings omitted.",
+      "steps": [
+        "Brown meats in batches; sauté vegetables and bloom spices.",
+        "Combine with tomatoes, paste, beans and water or broth.",
+        "Simmer uncovered 45–60 minutes; portion by measured yield."
+      ],
+      "source": "turkey_beef_ancho_chili.html",
+      "freeze": true
+    },
+    {
+      "id": "flounder-butter",
+      "name": "Lemon-garlic butter flounder",
+      "category": "Protein",
+      "yield": 4,
+      "serving": "1 fillet (4 oz raw)",
+      "items": [
+        [
+          "raw-flounder",
+          4
+        ],
+        [
+          "butter",
+          1.5
+        ],
+        [
+          "spices",
+          0.75
+        ],
+        [
+          "lemon",
+          0.5
+        ]
+      ],
+      "notes": "Four fillets, 1 lb raw total. All butter counted.",
+      "steps": [
+        "Pat fish dry; brush with melted butter and season.",
+        "Bake at 400°F until fish reaches 145°F; finish with lemon."
+      ],
+      "source": "lemon_garlic_butter_flounder.html",
+      "freeze": false
+    },
+    {
+      "id": "carrots-glazed",
+      "name": "Honey-butter dill carrots",
+      "category": "Sides",
+      "yield": 3,
+      "serving": "1/3 batch",
+      "items": [
+        [
+          "carrot-weight",
+          4.536
+        ],
+        [
+          "butter",
+          1
+        ],
+        [
+          "honey",
+          3
+        ],
+        [
+          "spices",
+          0.25
+        ],
+        [
+          "lemon",
+          0.3333333333333333
+        ]
+      ],
+      "notes": "Three portions from original 2–3; all glaze counted.",
+      "steps": [
+        "Simmer carrots with butter, salt and water until tender.",
+        "Add honey and reduce uncovered until glossy; finish with dill and lemon."
+      ],
+      "source": "flounder_dinner_sides.html",
+      "freeze": true
+    },
+    {
+      "id": "rice-lemon",
+      "name": "Lemon-butter parsley rice",
+      "category": "Sides",
+      "yield": 2,
+      "serving": "1/2 batch (~1 cup)",
+      "items": [
+        [
+          "rice",
+          2
+        ],
+        [
+          "butter",
+          0.6666666666666666
+        ],
+        [
+          "lemon",
+          0.5
+        ]
+      ],
+      "notes": "Two servings; parsley and optional zest negligible.",
+      "steps": [
+        "Reheat rice with a little water until steaming.",
+        "Stir in butter, lemon and parsley."
+      ],
+      "source": "flounder_dinner_sides.html",
+      "freeze": true
+    },
+    {
+      "id": "roast-herb",
+      "name": "Rosemary-thyme butter roast chicken",
+      "category": "Protein",
+      "yield": 6,
+      "serving": "1/6 estimated edible batch",
+      "items": [
+        [
+          "roast-mixed",
+          6
+        ],
+        [
+          "butter",
+          2
+        ],
+        [
+          "oil",
+          3
+        ],
+        [
+          "spices",
+          6.25
+        ]
+      ],
+      "notes": "6 lb bone-in raw chicken assumed to yield 36 oz cooked edible meat and skin; all added fat counted. Weigh actual carved meat; bone weight excluded.",
+      "steps": [
+        "Mix herb butter and rub under skin; coat exterior with remaining butter, oil and paprika.",
+        "Roast spatchcocked chicken at 450°F to 165°F in thickest breast; rest before carving."
+      ],
+      "source": "rosemary_thyme_butter_roast_chicken.html",
+      "freeze": true
+    },
+    {
+      "id": "roast-potatoes",
+      "name": "Spatchcock chicken with baked potatoes",
+      "category": "Main dishes",
+      "yield": 6,
+      "serving": "1/6 estimated dinner batch",
+      "items": [
+        [
+          "roast-mixed",
+          6
+        ],
+        [
+          "baked",
+          6
+        ],
+        [
+          "oil",
+          9
+        ],
+        [
+          "spices",
+          7
+        ]
+      ],
+      "notes": "6.3 lb bone-in chicken assumed 36 oz edible cooked; potato quantity unspecified, model uses six 200 g potatoes and 1 tbsp potato oil plus 2 tbsp chicken oil. This is a portion model, not a measured recipe.",
+      "steps": [
+        "Season dry-brined chicken with oil and spices; roast at 425°F.",
+        "Roast potatoes on separate sheet, starting about 15 minutes later.",
+        "Cook chicken to 165°F and potatoes until tender."
+      ],
+      "source": "spatchcock_chicken_baked_potatoes.html",
+      "freeze": true
+    },
+    {
+      "id": "roast-carrots",
+      "name": "Roast chicken, baked potatoes and honey-lemon carrots",
+      "category": "Main dishes",
+      "yield": 4,
+      "serving": "1/4 estimated dinner batch",
+      "items": [
+        [
+          "roast-mixed",
+          4
+        ],
+        [
+          "baked",
+          4
+        ],
+        [
+          "carrot-weight",
+          4.536
+        ],
+        [
+          "oil",
+          6
+        ],
+        [
+          "butter",
+          1
+        ],
+        [
+          "honey",
+          4.5
+        ],
+        [
+          "lemon",
+          0.5
+        ]
+      ],
+      "notes": "4 lb bone-in bird assumed 24 oz edible cooked; four 200 g potatoes, 1 tbsp unspecified chicken/potato oil plus 1 tbsp carrot oil.",
+      "steps": [
+        "Roast potatoes and spatchcock chicken at 450°F, staggering start times.",
+        "Roast carrots separately, glaze with honey and butter in final minutes.",
+        "Cook chicken to 165°F; finish carrots with lemon."
+      ],
+      "source": "spatchcock_chicken_dinner_updated.html",
+      "freeze": true
+    },
+    {
+      "id": "roast-sprouts",
+      "name": "Spatchcock chicken, Brussels sprouts and carrots",
+      "category": "Main dishes",
+      "yield": 4,
+      "serving": "1/4 estimated dinner batch",
+      "items": [
+        [
+          "roast-mixed",
+          4
+        ],
+        [
+          "brussels",
+          3
+        ],
+        [
+          "carrot-weight",
+          4.536
+        ],
+        [
+          "oil",
+          12
+        ],
+        [
+          "butter",
+          1
+        ],
+        [
+          "spices",
+          4
+        ]
+      ],
+      "notes": "Portion model: original lacks whole chicken and carrot amounts. Assumes 24 oz cooked edible meat, 1 lb each vegetables, 4 tbsp total oil, 1 tbsp butter. Sprouts volume estimated.",
+      "steps": [
+        "Season dry-brined chicken; roast at 450°F.",
+        "Roast sprouts and carrots on separate sheet until tender.",
+        "Cook chicken to 165°F, rest, and finish vegetables with lemon or butter."
+      ],
+      "source": "spatchcock_chicken_dinner.html",
+      "freeze": true
     }
   ],
   "meals": [
@@ -1085,19 +2533,6 @@
       ]
     },
     {
-      "name": "Oatmeal and egg bites",
-      "items": [
-        [
-          "oat-apple",
-          1
-        ],
-        [
-          "eggbite",
-          2
-        ]
-      ]
-    },
-    {
       "name": "Shake and apple",
       "items": [
         [
@@ -1123,6 +2558,66 @@
         ],
         [
           "greenbeans",
+          1
+        ]
+      ]
+    },
+    {
+      "name": "Flounder, lemon rice and glazed carrots",
+      "items": [
+        [
+          "flounder-butter",
+          2
+        ],
+        [
+          "rice-lemon",
+          1
+        ],
+        [
+          "carrots-glazed",
+          1
+        ]
+      ]
+    },
+    {
+      "name": "Apple oats and sausage egg bites",
+      "items": [
+        [
+          "oat-apple",
+          1
+        ],
+        [
+          "sausage-veggie-bites",
+          3
+        ]
+      ]
+    },
+    {
+      "name": "Cinnamon apples with yogurt and granola",
+      "items": [
+        [
+          "cinnamon-apples",
+          1
+        ],
+        [
+          "yogurt",
+          0.5
+        ],
+        [
+          "granola-maple",
+          1
+        ]
+      ]
+    },
+    {
+      "name": "Lighter chili chicken bowl and shake",
+      "items": [
+        [
+          "rice-chili-butter-light",
+          1
+        ],
+        [
+          "shake",
           1
         ]
       ]
