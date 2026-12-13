@@ -10,7 +10,8 @@
       "protein": 6.3,
       "fiber": 0,
       "freeze": false,
-      "source": "Generic reference estimate; not individually verified against USDA or a product label."
+      "source": "Generic reference estimate; not individually verified against USDA or a product label.",
+      "group": "Eggs"
     },
     {
       "id": "eggwhite",
@@ -21,7 +22,8 @@
       "protein": 10.9,
       "fiber": 0,
       "freeze": true,
-      "source": "Generic reference estimate; not individually verified against USDA or a product label."
+      "source": "Generic reference estimate; not individually verified against USDA or a product label.",
+      "visibility": "ingredient"
     },
     {
       "id": "oats",
@@ -32,7 +34,8 @@
       "protein": 5,
       "fiber": 4,
       "freeze": true,
-      "source": "Generic reference estimate; not individually verified against USDA or a product label."
+      "source": "Generic reference estimate; not individually verified against USDA or a product label.",
+      "visibility": "ingredient"
     },
     {
       "id": "oatcooked",
@@ -43,7 +46,8 @@
       "protein": 6,
       "fiber": 4,
       "freeze": true,
-      "source": "Generic reference estimate; not individually verified against USDA or a product label."
+      "source": "Generic reference estimate; not individually verified against USDA or a product label.",
+      "group": "Oatmeal"
     },
     {
       "id": "hashbrown",
@@ -76,7 +80,8 @@
       "protein": 52.7,
       "fiber": 0,
       "freeze": true,
-      "source": "Generic reference estimate; not individually verified against USDA or a product label."
+      "source": "Generic reference estimate; not individually verified against USDA or a product label.",
+      "group": "Chicken"
     },
     {
       "id": "thigh",
@@ -87,7 +92,8 @@
       "protein": 42,
       "fiber": 0,
       "freeze": true,
-      "source": "Generic reference estimate; not individually verified against USDA or a product label."
+      "source": "Generic reference estimate; not individually verified against USDA or a product label.",
+      "group": "Chicken"
     },
     {
       "id": "porkloin",
@@ -153,7 +159,8 @@
       "protein": 22,
       "fiber": 0,
       "freeze": true,
-      "source": "Generic reference estimate; not individually verified against USDA or a product label."
+      "source": "Generic reference estimate; not individually verified against USDA or a product label.",
+      "visibility": "ingredient"
     },
     {
       "id": "pork",
@@ -164,7 +171,8 @@
       "protein": 19,
       "fiber": 0,
       "freeze": true,
-      "source": "Generic reference estimate; not individually verified against USDA or a product label."
+      "source": "Generic reference estimate; not individually verified against USDA or a product label.",
+      "visibility": "ingredient"
     },
     {
       "id": "rice",
@@ -175,7 +183,8 @@
       "protein": 4.3,
       "fiber": 0.6,
       "freeze": true,
-      "source": "Generic reference estimate; not individually verified against USDA or a product label."
+      "source": "Generic reference estimate; not individually verified against USDA or a product label.",
+      "group": "Rice"
     },
     {
       "id": "brownrice",
@@ -186,7 +195,8 @@
       "protein": 5,
       "fiber": 3.5,
       "freeze": true,
-      "source": "Generic reference estimate; not individually verified against USDA or a product label."
+      "source": "Generic reference estimate; not individually verified against USDA or a product label.",
+      "group": "Rice"
     },
     {
       "id": "potato",
@@ -197,7 +207,8 @@
       "protein": 2,
       "fiber": 2.2,
       "freeze": false,
-      "source": "Generic reference estimate; not individually verified against USDA or a product label."
+      "source": "Generic reference estimate; not individually verified against USDA or a product label.",
+      "visibility": "ingredient"
     },
     {
       "id": "baked",
@@ -208,7 +219,8 @@
       "protein": 5,
       "fiber": 4.4,
       "freeze": true,
-      "source": "Generic reference estimate; not individually verified against USDA or a product label."
+      "source": "Generic reference estimate; not individually verified against USDA or a product label.",
+      "group": "Potatoes"
     },
     {
       "id": "sweetpotato",
@@ -296,7 +308,8 @@
       "protein": 3.7,
       "fiber": 5,
       "freeze": true,
-      "source": "Generic reference estimate; not individually verified against USDA or a product label."
+      "source": "Generic reference estimate; not individually verified against USDA or a product label.",
+      "group": "Broccoli"
     },
     {
       "id": "peas",
@@ -329,7 +342,9 @@
       "protein": 0.6,
       "fiber": 1.7,
       "freeze": true,
-      "source": "Generic reference estimate; not individually verified against USDA or a product label."
+      "source": "Generic reference estimate; not individually verified against USDA or a product label.",
+      "group": "Carrots",
+      "visibility": "ingredient"
     },
     {
       "id": "corn",
@@ -373,7 +388,8 @@
       "protein": 4,
       "fiber": 4,
       "freeze": true,
-      "source": "Generic reference estimate; not individually verified against USDA or a product label."
+      "source": "Generic reference estimate; not individually verified against USDA or a product label.",
+      "group": "Brussels sprouts"
     },
     {
       "id": "cabbage",
@@ -406,7 +422,8 @@
       "protein": 1.2,
       "fiber": 1.9,
       "freeze": true,
-      "source": "Generic reference estimate; not individually verified against USDA or a product label."
+      "source": "Generic reference estimate; not individually verified against USDA or a product label.",
+      "visibility": "ingredient"
     },
     {
       "id": "garlic",
@@ -417,7 +434,8 @@
       "protein": 0.2,
       "fiber": 0.1,
       "freeze": true,
-      "source": "Generic reference estimate; not individually verified against USDA or a product label."
+      "source": "Generic reference estimate; not individually verified against USDA or a product label.",
+      "visibility": "ingredient"
     },
     {
       "id": "crushed",
@@ -428,7 +446,8 @@
       "protein": 1.6,
       "fiber": 1.9,
       "freeze": true,
-      "source": "Generic reference estimate; not individually verified against USDA or a product label."
+      "source": "Generic reference estimate; not individually verified against USDA or a product label.",
+      "visibility": "ingredient"
     },
     {
       "id": "diced",
@@ -439,7 +458,8 @@
       "protein": 1.1,
       "fiber": 1.2,
       "freeze": true,
-      "source": "Generic reference estimate; not individually verified against USDA or a product label."
+      "source": "Generic reference estimate; not individually verified against USDA or a product label.",
+      "visibility": "ingredient"
     },
     {
       "id": "sauce",
@@ -450,7 +470,8 @@
       "protein": 1.3,
       "fiber": 1.5,
       "freeze": true,
-      "source": "Generic reference estimate; not individually verified against USDA or a product label."
+      "source": "Generic reference estimate; not individually verified against USDA or a product label.",
+      "visibility": "ingredient"
     },
     {
       "id": "paste",
@@ -461,7 +482,8 @@
       "protein": 0.7,
       "fiber": 0.7,
       "freeze": true,
-      "source": "Generic reference estimate; not individually verified against USDA or a product label."
+      "source": "Generic reference estimate; not individually verified against USDA or a product label.",
+      "visibility": "ingredient"
     },
     {
       "id": "soy",
@@ -494,7 +516,8 @@
       "protein": 24,
       "fiber": 0,
       "freeze": false,
-      "source": "Generic reference estimate; not individually verified against USDA or a product label."
+      "source": "Generic reference estimate; not individually verified against USDA or a product label.",
+      "visibility": "ingredient"
     },
     {
       "id": "cottage",
@@ -516,7 +539,8 @@
       "protein": 0.5,
       "fiber": 4.4,
       "freeze": false,
-      "source": "Generic reference estimate; not individually verified against USDA or a product label."
+      "source": "Generic reference estimate; not individually verified against USDA or a product label.",
+      "group": "Apples"
     },
     {
       "id": "banana",
@@ -576,57 +600,62 @@
     {
       "id": "pb",
       "name": "Peanut butter",
-      "category": "Drinks & snacks",
+      "category": "Extras & toppings",
       "serving": "1 tbsp",
       "cal": 95,
       "protein": 4,
       "fiber": 1,
       "freeze": false,
-      "source": "Generic reference estimate; not individually verified against USDA or a product label."
+      "source": "Generic reference estimate; not individually verified against USDA or a product label.",
+      "visibility": "extra"
     },
     {
       "id": "cheddar",
       "name": "Cheddar",
-      "category": "Ingredients",
+      "category": "Extras & toppings",
       "serving": "1 oz",
       "cal": 114,
       "protein": 7,
       "fiber": 0,
       "freeze": false,
-      "source": "Generic reference estimate; not individually verified against USDA or a product label."
+      "source": "Generic reference estimate; not individually verified against USDA or a product label.",
+      "visibility": "extra"
     },
     {
       "id": "butter",
       "name": "Butter",
-      "category": "Ingredients",
+      "category": "Extras & toppings",
       "serving": "1 tbsp",
       "cal": 102,
       "protein": 0.1,
       "fiber": 0,
       "freeze": false,
-      "source": "Generic reference estimate; not individually verified against USDA or a product label."
+      "source": "Generic reference estimate; not individually verified against USDA or a product label.",
+      "visibility": "extra"
     },
     {
       "id": "oil",
       "name": "Olive oil",
-      "category": "Ingredients",
+      "category": "Extras & toppings",
       "serving": "1 tsp",
       "cal": 40,
       "protein": 0,
       "fiber": 0,
       "freeze": false,
-      "source": "Generic reference estimate; not individually verified against USDA or a product label."
+      "source": "Generic reference estimate; not individually verified against USDA or a product label.",
+      "visibility": "extra"
     },
     {
       "id": "maple",
       "name": "Maple syrup",
-      "category": "Ingredients",
+      "category": "Extras & toppings",
       "serving": "1 tbsp",
       "cal": 52,
       "protein": 0,
       "fiber": 0,
       "freeze": false,
-      "source": "Generic reference estimate; not individually verified against USDA or a product label."
+      "source": "Generic reference estimate; not individually verified against USDA or a product label.",
+      "visibility": "extra"
     },
     {
       "id": "spices",
@@ -637,7 +666,8 @@
       "protein": 0.3,
       "fiber": 0.4,
       "freeze": false,
-      "source": "Generic reference estimate; not individually verified against USDA or a product label."
+      "source": "Generic reference estimate; not individually verified against USDA or a product label.",
+      "visibility": "ingredient"
     },
     {
       "id": "bagel",
@@ -659,7 +689,8 @@
       "protein": 5,
       "fiber": 4,
       "freeze": false,
-      "source": "Generic reference estimate; verify with USDA or product label."
+      "source": "Generic reference estimate; verify with USDA or product label.",
+      "visibility": "ingredient"
     },
     {
       "id": "raw-chicken",
@@ -670,7 +701,8 @@
       "protein": 25.5,
       "fiber": 0,
       "freeze": false,
-      "source": "Generic reference estimate; verify with USDA or product label."
+      "source": "Generic reference estimate; verify with USDA or product label.",
+      "visibility": "ingredient"
     },
     {
       "id": "raw-flounder",
@@ -681,7 +713,8 @@
       "protein": 14,
       "fiber": 0,
       "freeze": false,
-      "source": "Generic reference estimate; verify with USDA or product label."
+      "source": "Generic reference estimate; verify with USDA or product label.",
+      "visibility": "ingredient"
     },
     {
       "id": "dry-noodles",
@@ -692,7 +725,8 @@
       "protein": 6,
       "fiber": 1.6,
       "freeze": false,
-      "source": "Generic reference estimate; verify with USDA or product label."
+      "source": "Generic reference estimate; verify with USDA or product label.",
+      "visibility": "ingredient"
     },
     {
       "id": "dry-rice",
@@ -703,18 +737,21 @@
       "protein": 7.1,
       "fiber": 1.3,
       "freeze": false,
-      "source": "Generic reference estimate; verify with USDA or product label."
+      "source": "Generic reference estimate; verify with USDA or product label.",
+      "visibility": "ingredient"
     },
     {
       "id": "cooked-turkey",
       "name": "Ground turkey, cooked 93% lean",
-      "category": "Ingredients",
+      "category": "Protein",
       "serving": "100 g cooked",
       "cal": 203,
       "protein": 27,
       "fiber": 0,
       "freeze": false,
-      "source": "Generic reference estimate; verify with USDA or product label."
+      "source": "Generic reference estimate; verify with USDA or product label.",
+      "visibility": "food",
+      "group": "Turkey"
     },
     {
       "id": "beef85",
@@ -725,18 +762,21 @@
       "protein": 21,
       "fiber": 0,
       "freeze": false,
-      "source": "Generic reference estimate; verify with USDA or product label."
+      "source": "Generic reference estimate; verify with USDA or product label.",
+      "visibility": "ingredient"
     },
     {
       "id": "turkey-sausage",
       "name": "Turkey sausage, generic",
-      "category": "Ingredients",
+      "category": "Protein",
       "serving": "4 oz",
       "cal": 180,
       "protein": 20,
       "fiber": 0,
       "freeze": false,
-      "source": "Generic reference estimate; verify with USDA or product label."
+      "source": "Generic reference estimate; verify with USDA or product label.",
+      "visibility": "food",
+      "group": "Turkey"
     },
     {
       "id": "pork-sausage-cooked",
@@ -747,7 +787,8 @@
       "protein": 19,
       "fiber": 0,
       "freeze": false,
-      "source": "Generic reference estimate; verify with USDA or product label."
+      "source": "Generic reference estimate; verify with USDA or product label.",
+      "visibility": "ingredient"
     },
     {
       "id": "fresh-spinach",
@@ -758,7 +799,8 @@
       "protein": 0.86,
       "fiber": 0.7,
       "freeze": false,
-      "source": "Generic reference estimate; verify with USDA or product label."
+      "source": "Generic reference estimate; verify with USDA or product label.",
+      "visibility": "ingredient"
     },
     {
       "id": "mushrooms",
@@ -769,7 +811,8 @@
       "protein": 3.1,
       "fiber": 1,
       "freeze": false,
-      "source": "Generic reference estimate; verify with USDA or product label."
+      "source": "Generic reference estimate; verify with USDA or product label.",
+      "visibility": "ingredient"
     },
     {
       "id": "raw-broccoli",
@@ -780,7 +823,8 @@
       "protein": 2.6,
       "fiber": 2.4,
       "freeze": false,
-      "source": "Generic reference estimate; verify with USDA or product label."
+      "source": "Generic reference estimate; verify with USDA or product label.",
+      "visibility": "ingredient"
     },
     {
       "id": "raw-cabbage",
@@ -791,7 +835,8 @@
       "protein": 1.1,
       "fiber": 2.2,
       "freeze": false,
-      "source": "Generic reference estimate; verify with USDA or product label."
+      "source": "Generic reference estimate; verify with USDA or product label.",
+      "visibility": "ingredient"
     },
     {
       "id": "carrot-weight",
@@ -802,18 +847,20 @@
       "protein": 0.9,
       "fiber": 2.8,
       "freeze": false,
-      "source": "Generic reference estimate; verify with USDA or product label."
+      "source": "Generic reference estimate; verify with USDA or product label.",
+      "visibility": "ingredient"
     },
     {
       "id": "honey",
       "name": "Honey",
-      "category": "Ingredients",
+      "category": "Extras & toppings",
       "serving": "1 tsp",
       "cal": 21,
       "protein": 0,
       "fiber": 0,
       "freeze": false,
-      "source": "Generic reference estimate; verify with USDA or product label."
+      "source": "Generic reference estimate; verify with USDA or product label.",
+      "visibility": "extra"
     },
     {
       "id": "brown-sugar",
@@ -824,7 +871,8 @@
       "protein": 0,
       "fiber": 0,
       "freeze": false,
-      "source": "Generic reference estimate; verify with USDA or product label."
+      "source": "Generic reference estimate; verify with USDA or product label.",
+      "visibility": "ingredient"
     },
     {
       "id": "coconut",
@@ -835,7 +883,8 @@
       "protein": 2,
       "fiber": 4.6,
       "freeze": false,
-      "source": "Generic reference estimate; verify with USDA or product label."
+      "source": "Generic reference estimate; verify with USDA or product label.",
+      "visibility": "ingredient"
     },
     {
       "id": "cranberries",
@@ -846,7 +895,8 @@
       "protein": 0,
       "fiber": 2,
       "freeze": false,
-      "source": "Generic reference estimate; verify with USDA or product label."
+      "source": "Generic reference estimate; verify with USDA or product label.",
+      "visibility": "ingredient"
     },
     {
       "id": "sliced-almonds",
@@ -857,7 +907,8 @@
       "protein": 4.9,
       "fiber": 2.9,
       "freeze": false,
-      "source": "Generic reference estimate; verify with USDA or product label."
+      "source": "Generic reference estimate; verify with USDA or product label.",
+      "visibility": "ingredient"
     },
     {
       "id": "stock",
@@ -868,40 +919,44 @@
       "protein": 3,
       "fiber": 0,
       "freeze": false,
-      "source": "Generic reference estimate; verify with USDA or product label."
+      "source": "Generic reference estimate; verify with USDA or product label.",
+      "visibility": "ingredient"
     },
     {
       "id": "soy-sauce",
       "name": "Soy sauce",
-      "category": "Ingredients",
+      "category": "Extras & toppings",
       "serving": "1 tbsp",
       "cal": 10,
       "protein": 1.3,
       "fiber": 0,
       "freeze": false,
-      "source": "Generic reference estimate; verify with USDA or product label."
+      "source": "Generic reference estimate; verify with USDA or product label.",
+      "visibility": "extra"
     },
     {
       "id": "chili-oil",
       "name": "Chili crisp, generic",
-      "category": "Ingredients",
+      "category": "Extras & toppings",
       "serving": "1 tsp",
       "cal": 35,
       "protein": 0,
       "fiber": 0,
       "freeze": false,
-      "source": "Generic reference estimate; verify with USDA or product label."
+      "source": "Generic reference estimate; verify with USDA or product label.",
+      "visibility": "extra"
     },
     {
       "id": "chili-sauce",
       "name": "Chili garlic sauce",
-      "category": "Ingredients",
+      "category": "Extras & toppings",
       "serving": "1 tsp",
       "cal": 5,
       "protein": 0,
       "fiber": 0,
       "freeze": false,
-      "source": "Generic reference estimate; verify with USDA or product label."
+      "source": "Generic reference estimate; verify with USDA or product label.",
+      "visibility": "extra"
     },
     {
       "id": "cornstarch",
@@ -912,7 +967,8 @@
       "protein": 0,
       "fiber": 0,
       "freeze": false,
-      "source": "Generic reference estimate; verify with USDA or product label."
+      "source": "Generic reference estimate; verify with USDA or product label.",
+      "visibility": "ingredient"
     },
     {
       "id": "lemon",
@@ -923,7 +979,8 @@
       "protein": 0,
       "fiber": 0.1,
       "freeze": false,
-      "source": "Generic reference estimate; verify with USDA or product label."
+      "source": "Generic reference estimate; verify with USDA or product label.",
+      "visibility": "ingredient"
     },
     {
       "id": "raw-pepper",
@@ -934,7 +991,8 @@
       "protein": 0.5,
       "fiber": 1.3,
       "freeze": false,
-      "source": "Generic reference estimate; verify with USDA or product label."
+      "source": "Generic reference estimate; verify with USDA or product label.",
+      "visibility": "ingredient"
     },
     {
       "id": "raw-onion",
@@ -945,7 +1003,8 @@
       "protein": 0.4,
       "fiber": 0.7,
       "freeze": false,
-      "source": "Generic reference estimate; verify with USDA or product label."
+      "source": "Generic reference estimate; verify with USDA or product label.",
+      "visibility": "ingredient"
     },
     {
       "id": "cooked-chicken-cup",
@@ -956,18 +1015,33 @@
       "protein": 43.4,
       "fiber": 0,
       "freeze": false,
-      "source": "Generic reference estimate; verify with USDA or product label."
+      "source": "Generic reference estimate; verify with USDA or product label.",
+      "visibility": "ingredient"
     },
     {
       "id": "roast-mixed",
       "name": "Roast chicken, meat and skin",
-      "category": "Ingredients",
+      "category": "Protein",
       "serving": "6 oz edible cooked",
       "cal": 406,
       "protein": 46,
       "fiber": 0,
       "freeze": false,
-      "source": "Generic reference estimate; verify with USDA or product label."
+      "source": "Generic reference estimate; verify with USDA or product label.",
+      "visibility": "food",
+      "group": "Chicken"
+    },
+    {
+      "id": "raw-brussels",
+      "name": "Brussels sprouts, raw",
+      "serving": "100 g",
+      "cal": 43,
+      "protein": 3.38,
+      "fiber": 3.8,
+      "category": "Ingredients",
+      "visibility": "ingredient",
+      "freeze": false,
+      "source": "Generic reference estimate; verify against USDA or labels."
     }
   ],
   "recipes": [
@@ -1012,7 +1086,8 @@
         "1/2 cup Greek yogurt",
         "1 tbsp butter",
         "1/2 tsp garlic powder"
-      ]
+      ],
+      "group": "Potatoes"
     },
     {
       "id": "chili",
@@ -1080,7 +1155,8 @@
         "8 oz tomato sauce",
         "2 cans beans (~3 cups drained)",
         "~14 tsp mixed chili powders, cumin, paprika, oregano and pepper"
-      ]
+      ],
+      "group": "Chili"
     },
     {
       "id": "egg-rice",
@@ -1156,7 +1232,8 @@
         "Brown turkey, add carrot and seasonings.",
         "Add a little water, cover briefly, then add spinach and peas.",
         "Stir in cooked rice and heat thoroughly."
-      ]
+      ],
+      "group": "Turkey rice dishes"
     },
     {
       "id": "mild-beans",
@@ -1196,7 +1273,8 @@
         "Soften carrot in oil and a splash of water.",
         "Add spices, drained beans and water; mash some beans.",
         "Add peas and cooked rice; heat thoroughly."
-      ]
+      ],
+      "group": "Bean and rice dishes"
     },
     {
       "id": "smoky-beans",
@@ -1244,7 +1322,8 @@
         "Brown onion in oil, add garlic and spices.",
         "Add beans and a little broth, then stir in cooked rice and heat thoroughly.",
         "Finish with cheese and yogurt."
-      ]
+      ],
+      "group": "Bean and rice dishes"
     },
     {
       "id": "sausage",
@@ -1267,7 +1346,8 @@
       "steps": [
         "Mix pork gently with seasonings and a little cold water.",
         "Shape six patties and cook until centers reach 160°F."
-      ]
+      ],
+      "group": "Breakfast sausage"
     },
     {
       "id": "shake",
@@ -1326,7 +1406,8 @@
         "Combine with two cups cooked oats; chill promptly and freeze in measured portions."
       ],
       "source": "maple_fruit_steel_cut_oats_one_page.html",
-      "freeze": true
+      "freeze": true,
+      "group": "Oatmeal"
     },
     {
       "id": "eggbite",
@@ -1357,7 +1438,8 @@
       "steps": [
         "Dice ham and vegetables, whisk eggs and combine.",
         "Divide among six greased or nonstick muffin cups. Bake at 350°F until set and centers reach 160°F."
-      ]
+      ],
+      "group": "Egg bites"
     },
     {
       "id": "oat-blueberry",
@@ -1385,7 +1467,8 @@
         "Mix with cooked oats and portion promptly."
       ],
       "source": "maple_fruit_steel_cut_oats_one_page.html",
-      "freeze": true
+      "freeze": true,
+      "group": "Oatmeal"
     },
     {
       "id": "cinnamon-apples",
@@ -1422,7 +1505,8 @@
         "Chill promptly and freeze in half-cup molds."
       ],
       "source": "freezer_cinnamon_apples.html",
-      "freeze": true
+      "freeze": true,
+      "group": "Apples"
     },
     {
       "id": "granola-maple",
@@ -1459,7 +1543,8 @@
         "Cool completely before breaking into clusters; store airtight at room temperature or freeze."
       ],
       "source": "maple_cinnamon_granola.html",
-      "freeze": true
+      "freeze": true,
+      "group": "Granola"
     },
     {
       "id": "granola-brown",
@@ -1508,7 +1593,8 @@
         "Cool thoroughly, break into clusters and add cranberries."
       ],
       "source": "maple_brown_sugar_granola.html",
-      "freeze": true
+      "freeze": true,
+      "group": "Granola"
     },
     {
       "id": "sausage-veggie-bites",
@@ -1561,7 +1647,8 @@
         "Fill molds three-quarters full and bake at 325°F until centers reach 160°F (about 28–38 minutes)."
       ],
       "source": "sausage_spinach_veggie_cottage_cheese_egg_bites.html",
-      "freeze": true
+      "freeze": true,
+      "group": "Egg bites"
     },
     {
       "id": "sausage-sage",
@@ -1590,7 +1677,8 @@
         "Cook to 160°F."
       ],
       "source": "pork_breakfast_sausage_patties.html",
-      "freeze": true
+      "freeze": true,
+      "group": "Breakfast sausage"
     },
     {
       "id": "fried-rice-cabbage",
@@ -1626,7 +1714,8 @@
         "Stir in cooked chicken and soy sauce; heat thoroughly to 165°F."
       ],
       "source": "chicken_cabbage_fried_rice_recipe.html",
-      "freeze": true
+      "freeze": true,
+      "group": "Chicken rice dishes"
     },
     {
       "id": "noodles-garlic",
@@ -1691,7 +1780,8 @@
         "Add spinach and noodles; heat through."
       ],
       "source": "chicken_spinach_rice_noodles.html",
-      "freeze": true
+      "freeze": true,
+      "group": "Chicken noodle dishes"
     },
     {
       "id": "noodles-chili",
@@ -1760,7 +1850,8 @@
         "Wilt spinach, toss with noodles and heat through."
       ],
       "source": "mild_chili_garlic_chicken_rice_noodles.html",
-      "freeze": true
+      "freeze": true,
+      "group": "Chicken noodle dishes"
     },
     {
       "id": "noodles-spicy",
@@ -1821,7 +1912,8 @@
         "Return chicken, toss with sauce and noodles."
       ],
       "source": "spicy_chicken_rice_vermicelli.html",
-      "freeze": true
+      "freeze": true,
+      "group": "Chicken noodle dishes"
     },
     {
       "id": "rice-garlic-ginger",
@@ -1886,7 +1978,8 @@
         "Wilt spinach and serve over rice."
       ],
       "source": "garlic_ginger_chicken_rice_bowl.html",
-      "freeze": true
+      "freeze": true,
+      "group": "Chicken rice dishes"
     },
     {
       "id": "rice-chili-butter",
@@ -1943,7 +2036,8 @@
         "Add spinach, chicken and rice; heat and finish with chili crisp."
       ],
       "source": "chili-garlic-butter-chicken-rice.html",
-      "freeze": true
+      "freeze": true,
+      "group": "Chicken rice dishes"
     },
     {
       "id": "rice-chili-butter-light",
@@ -1994,7 +2088,8 @@
         "Prepare as the original chili garlic butter chicken rice bowl, using the reduced butter and rice quantities."
       ],
       "source": "Adapted from chili-garlic-butter-chicken-rice.html",
-      "freeze": true
+      "freeze": true,
+      "group": "Chicken rice dishes"
     },
     {
       "id": "turkey-chili-rice",
@@ -2055,7 +2150,8 @@
         "Glaze with sauce and serve over rice."
       ],
       "source": "chili_garlic_turkey_rice_bowls.html",
-      "freeze": true
+      "freeze": true,
+      "group": "Turkey rice dishes"
     },
     {
       "id": "turkey-lime-rice",
@@ -2104,7 +2200,8 @@
         "Finish with lime juice and zest."
       ],
       "source": "southwestern-turkey-pinto-lime-rice-skillet.html",
-      "freeze": true
+      "freeze": true,
+      "group": "Turkey rice dishes"
     },
     {
       "id": "turkey-sausage-rice",
@@ -2169,7 +2266,8 @@
         "Return sausage and serve over cooked rice."
       ],
       "source": "turkey_sausage_peppers_rice.html",
-      "freeze": true
+      "freeze": true,
+      "group": "Turkey rice dishes"
     },
     {
       "id": "chili-beef",
@@ -2234,7 +2332,8 @@
         "Simmer uncovered 45–60 minutes; portion by measured yield."
       ],
       "source": "turkey_beef_ancho_chili.html",
-      "freeze": true
+      "freeze": true,
+      "group": "Chili"
     },
     {
       "id": "flounder-butter",
@@ -2266,7 +2365,8 @@
         "Bake at 400°F until fish reaches 145°F; finish with lemon."
       ],
       "source": "lemon_garlic_butter_flounder.html",
-      "freeze": false
+      "freeze": false,
+      "group": "Flounder"
     },
     {
       "id": "carrots-glazed",
@@ -2302,7 +2402,8 @@
         "Add honey and reduce uncovered until glossy; finish with dill and lemon."
       ],
       "source": "flounder_dinner_sides.html",
-      "freeze": true
+      "freeze": true,
+      "group": "Carrots"
     },
     {
       "id": "rice-lemon",
@@ -2330,7 +2431,8 @@
         "Stir in butter, lemon and parsley."
       ],
       "source": "flounder_dinner_sides.html",
-      "freeze": true
+      "freeze": true,
+      "group": "Rice"
     },
     {
       "id": "roast-herb",
@@ -2362,7 +2464,8 @@
         "Roast spatchcocked chicken at 450°F to 165°F in thickest breast; rest before carving."
       ],
       "source": "rosemary_thyme_butter_roast_chicken.html",
-      "freeze": true
+      "freeze": true,
+      "group": "Chicken"
     },
     {
       "id": "roast-potatoes",
@@ -2395,7 +2498,8 @@
         "Cook chicken to 165°F and potatoes until tender."
       ],
       "source": "spatchcock_chicken_baked_potatoes.html",
-      "freeze": true
+      "freeze": true,
+      "visibility": "meal"
     },
     {
       "id": "roast-carrots",
@@ -2440,7 +2544,8 @@
         "Cook chicken to 165°F; finish carrots with lemon."
       ],
       "source": "spatchcock_chicken_dinner_updated.html",
-      "freeze": true
+      "freeze": true,
+      "visibility": "meal"
     },
     {
       "id": "roast-sprouts",
@@ -2481,7 +2586,278 @@
         "Cook chicken to 165°F, rest, and finish vegetables with lemon or butter."
       ],
       "source": "spatchcock_chicken_dinner.html",
-      "freeze": true
+      "freeze": true,
+      "visibility": "meal"
+    },
+    {
+      "id": "carrots-butter",
+      "name": "Stovetop buttered carrots",
+      "category": "Vegetables",
+      "group": "Carrots",
+      "serving": "150 g raw carrots (one portion)",
+      "items": [
+        [
+          "carrot-weight",
+          1.5
+        ],
+        [
+          "butter",
+          0.3333333333333333
+        ]
+      ],
+      "notes": "Assumes 1 tsp butter retained per portion; cooked volume varies.",
+      "steps": [
+        "Simmer carrots until tender; drain and toss with butter."
+      ],
+      "yield": 1,
+      "freeze": true,
+      "adjustFat": {
+        "butter": 1,
+        "oil": 0
+      }
+    },
+    {
+      "id": "carrots-oil-butter",
+      "name": "Stovetop carrots, oil and butter",
+      "category": "Vegetables",
+      "group": "Carrots",
+      "serving": "150 g raw carrots (one portion)",
+      "items": [
+        [
+          "carrot-weight",
+          1.5
+        ],
+        [
+          "butter",
+          0.3333333333333333
+        ],
+        [
+          "oil",
+          1
+        ]
+      ],
+      "notes": "Assumes 1 tsp each butter and olive oil retained.",
+      "steps": [
+        "Cook carrots in a covered skillet with a splash of water; finish with oil and butter."
+      ],
+      "yield": 1,
+      "freeze": true,
+      "adjustFat": {
+        "butter": 1,
+        "oil": 1
+      }
+    },
+    {
+      "id": "carrots-plain",
+      "name": "Steamed carrots",
+      "category": "Vegetables",
+      "group": "Carrots",
+      "serving": "150 g raw carrots (one portion)",
+      "items": [
+        [
+          "carrot-weight",
+          1.5
+        ]
+      ],
+      "notes": "No added fat.",
+      "steps": [
+        "Steam until tender."
+      ],
+      "yield": 1,
+      "freeze": true,
+      "adjustFat": {
+        "butter": 0,
+        "oil": 0
+      }
+    },
+    {
+      "id": "brussels-air",
+      "name": "Air-fried Brussels sprouts, generous oil",
+      "category": "Vegetables",
+      "group": "Brussels sprouts",
+      "serving": "1/3 lb raw (151 g)",
+      "items": [
+        [
+          "raw-brussels",
+          1.512
+        ],
+        [
+          "oil",
+          3
+        ]
+      ],
+      "notes": "Assumes 1 tbsp oil per portion, or 3 tbsp per lb, all consumed.",
+      "steps": [
+        "Halve sprouts, toss with oil and season; air fry until browned and tender."
+      ],
+      "yield": 1,
+      "freeze": true,
+      "adjustFat": {
+        "butter": 0,
+        "oil": 3
+      }
+    },
+    {
+      "id": "brussels-light",
+      "name": "Air-fried Brussels sprouts, lightly oiled",
+      "category": "Vegetables",
+      "group": "Brussels sprouts",
+      "serving": "1/3 lb raw (151 g)",
+      "items": [
+        [
+          "raw-brussels",
+          1.512
+        ],
+        [
+          "oil",
+          1
+        ]
+      ],
+      "notes": "Assumes 1 tsp oil per portion.",
+      "steps": [
+        "Halve sprouts, toss with oil and season; air fry until browned and tender."
+      ],
+      "yield": 1,
+      "freeze": true,
+      "adjustFat": {
+        "butter": 0,
+        "oil": 1
+      }
+    },
+    {
+      "id": "potato-air",
+      "name": "Air-fried roasted potatoes",
+      "category": "Sides",
+      "group": "Potatoes",
+      "serving": "200 g raw potatoes",
+      "items": [
+        [
+          "potato",
+          2
+        ],
+        [
+          "oil",
+          2
+        ]
+      ],
+      "notes": "Assumes 2 tsp olive oil per portion.",
+      "steps": [
+        "Cut potatoes into chunks, toss with oil and season; air fry until tender and crisp."
+      ],
+      "yield": 1,
+      "freeze": true,
+      "adjustFat": {
+        "butter": 0,
+        "oil": 2
+      }
+    },
+    {
+      "id": "potato-butter",
+      "name": "Baked potato with butter",
+      "category": "Sides",
+      "group": "Potatoes",
+      "serving": "200 g cooked potato",
+      "items": [
+        [
+          "baked",
+          1
+        ],
+        [
+          "butter",
+          1
+        ]
+      ],
+      "notes": "Includes 1 tbsp butter.",
+      "steps": [
+        "Bake potato until tender; split and add butter."
+      ],
+      "yield": 1,
+      "freeze": true,
+      "adjustFat": {
+        "butter": 3,
+        "oil": 0
+      }
+    },
+    {
+      "id": "broccoli-oil",
+      "name": "Roasted broccoli with olive oil",
+      "category": "Vegetables",
+      "group": "Broccoli",
+      "serving": "150 g raw broccoli",
+      "items": [
+        [
+          "raw-broccoli",
+          1.6483516483516483
+        ],
+        [
+          "oil",
+          2
+        ]
+      ],
+      "notes": "Includes 2 tsp oil per portion.",
+      "steps": [
+        "Toss broccoli with oil and roast or air fry until tender."
+      ],
+      "yield": 1,
+      "freeze": true,
+      "adjustFat": {
+        "butter": 0,
+        "oil": 2
+      }
+    },
+    {
+      "id": "chicken-grilled",
+      "name": "Grilled chicken breast, lightly oiled",
+      "category": "Protein",
+      "group": "Chicken",
+      "serving": "6 oz cooked",
+      "items": [
+        [
+          "chicken",
+          1
+        ],
+        [
+          "oil",
+          1
+        ]
+      ],
+      "notes": "Includes 1 tsp oil per portion.",
+      "steps": [
+        "Grill chicken to 165°F; weigh cooked edible portion."
+      ],
+      "yield": 1,
+      "freeze": true,
+      "adjustFat": {
+        "butter": 0,
+        "oil": 1
+      }
+    },
+    {
+      "id": "eggs-butter",
+      "name": "Eggs cooked in butter",
+      "category": "Breakfast",
+      "group": "Eggs",
+      "serving": "2 large eggs",
+      "items": [
+        [
+          "egg",
+          2
+        ],
+        [
+          "butter",
+          0.3333333333333333
+        ]
+      ],
+      "notes": "Includes 1 tsp butter.",
+      "steps": [
+        "Scramble or fry eggs in butter until set."
+      ],
+      "yield": 1,
+      "freeze": true,
+      "adjustFat": {
+        "butter": 1,
+        "oil": 0
+      }
     }
   ],
   "meals": [
@@ -2618,6 +2994,53 @@
         ],
         [
           "shake",
+          1
+        ]
+      ]
+    },
+    {
+      "name": "Roast chicken, Brussels sprouts and carrots",
+      "items": [
+        [
+          "roast-mixed",
+          1
+        ],
+        [
+          "brussels-air",
+          1
+        ],
+        [
+          "carrots-oil-butter",
+          1
+        ]
+      ]
+    },
+    {
+      "name": "Roast chicken and baked potato",
+      "items": [
+        [
+          "roast-mixed",
+          1
+        ],
+        [
+          "baked",
+          1
+        ]
+      ]
+    },
+    {
+      "name": "Roast chicken, baked potato and honey carrots",
+      "items": [
+        [
+          "roast-mixed",
+          1
+        ],
+        [
+          "baked",
+          1
+        ],
+        [
+          "carrots-glazed",
           1
         ]
       ]
