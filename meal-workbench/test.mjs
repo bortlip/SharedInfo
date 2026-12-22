@@ -10,4 +10,12 @@ assert.equal(totals([{nutrition:lookup('rice'),qty:1.5}]).cal,307.5);
 assert.equal(totals([]).cal,0);
 assert.ok(validState({version:1,targets:{min:1600,max:1800,protein:100},days:{},favorites:[],custom:[],meals:[]}));
 assert.ok(!validState({version:1,targets:{min:1800,max:1600,protein:100}}));
+
+const sandwich=d.meals.find(m=>m.name==='Sausage & egg breakfast sandwich');
+assert.deepEqual(sum(sandwich.items,lookup),{cal:476,protein:24,fiber:1});
+const hb=lookup('wegmans-hash-brown-patty');
+assert.deepEqual([hb.cal,hb.protein,hb.carbs,hb.fat],[110,1,15,5]);
+assert.deepEqual([lookup(sandwich.items[0][0]).carbs,lookup(sandwich.items[0][0]).fat],[26.5,29.5]);
+assert.deepEqual([0,1,2].map(q=>sum([...sandwich.items,[hb.id,q]],lookup).cal),[476,586,696]);
+
 console.log('All nutrition and state tests passed.');

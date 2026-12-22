@@ -1042,6 +1042,36 @@
       "visibility": "ingredient",
       "freeze": false,
       "source": "Generic reference estimate; verify against USDA or labels."
+    },
+    {
+      "id": "sausage-egg-english-muffin-sandwich",
+      "name": "Sausage & egg breakfast sandwich",
+      "category": "Breakfast",
+      "serving": "1 sandwich",
+      "cal": 476,
+      "protein": 24,
+      "fiber": 1,
+      "carbs": 26.5,
+      "fat": 29.5,
+      "freeze": false,
+      "visibility": "meal",
+      "source": "Estimated from ingredient portions; not verified against product labels.",
+      "notes": "1 homemade 1/6 lb pork sausage patty with a little brown sugar, 1 Thomas' Original English muffin, 1 large egg, and 1 tbsp butter. Fiber is estimated. Fixed nutrition estimate; generic sausage recipes use different assumptions."
+    },
+    {
+      "id": "wegmans-hash-brown-patty",
+      "name": "Wegmans hash brown patty",
+      "category": "Breakfast",
+      "serving": "1 patty",
+      "cal": 110,
+      "protein": 1,
+      "fiber": 1,
+      "carbs": 15,
+      "fat": 5,
+      "freeze": true,
+      "source": "Estimated per patty; verify against the package label. Fiber is estimated.",
+      "visibility": "food",
+      "group": "Hash browns"
     }
   ],
   "recipes": [
@@ -3041,6 +3071,15 @@
         ],
         [
           "carrots-glazed",
+          1
+        ]
+      ]
+    },
+    {
+      "name": "Sausage & egg breakfast sandwich",
+      "items": [
+        [
+          "sausage-egg-english-muffin-sandwich",
           1
         ]
       ]
