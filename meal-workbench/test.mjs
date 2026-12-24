@@ -18,4 +18,18 @@ assert.deepEqual([hb.cal,hb.protein,hb.carbs,hb.fat],[110,1,15,5]);
 assert.deepEqual([lookup(sandwich.items[0][0]).carbs,lookup(sandwich.items[0][0]).fat],[26.5,29.5]);
 assert.deepEqual([0,1,2].map(q=>sum([...sandwich.items,[hb.id,q]],lookup).cal),[476,586,696]);
 
+const proteinOatmeal=d.meals.find(m=>m.name==='Maple Blueberry Protein Steel-Cut Oatmeal');
+assert.deepEqual(proteinOatmeal.items,[['oat-blueberry-four-cup',1],['whey-18g-protein-estimate',1]]);
+const oatRecipe=d.recipes.find(r=>r.id==='oat-blueberry-four-cup');
+assert.deepEqual(oatRecipe.items,[['oats',4],['berries',4/3],['maple',1]]);
+assert.equal(oatRecipe.yield,4);
+const oatmealTotals=sum(proteinOatmeal.items,lookup);
+assert.equal(oatmealTotals.cal,291);
+assert.equal(Math.round(oatmealTotals.protein),23);
+assert.equal(oatmealTotals.fiber,5.2);
+assert.equal(proteinOatmeal.carbs,40.5);
+assert.equal(proteinOatmeal.fat,4.7);
+assert.equal(lookup('whey').protein,24);
+assert.equal(lookup('whey-18g-protein-estimate').protein,18);
+
 console.log('All nutrition and state tests passed.');

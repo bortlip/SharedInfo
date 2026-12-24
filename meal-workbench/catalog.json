@@ -1072,6 +1072,20 @@
       "source": "Estimated per patty; verify against the package label. Fiber is estimated.",
       "visibility": "food",
       "group": "Hash browns"
+    },
+    {
+      "id": "whey-18g-protein-estimate",
+      "name": "Whey powder, 18 g protein per scoop (estimate)",
+      "category": "Drinks & snacks",
+      "serving": "1 scoop",
+      "cal": 100,
+      "protein": 18,
+      "fiber": 0,
+      "carbs": 3,
+      "fat": 2,
+      "freeze": false,
+      "source": "Estimated scoop nutrition used for maple blueberry protein oatmeal; not verified against a product label. Distinct from generic whey (120 kcal, 24 g protein).",
+      "visibility": "ingredient"
     }
   ],
   "recipes": [
@@ -2888,6 +2902,38 @@
         "butter": 1,
         "oil": 0
       }
+    },
+    {
+      "id": "oat-blueberry-four-cup",
+      "name": "Maple blueberry steel-cut oats (4-cup batch)",
+      "category": "Breakfast",
+      "yield": 4,
+      "serving": "1 cup cooked oatmeal (estimated)",
+      "items": [
+        [
+          "oats",
+          4
+        ],
+        [
+          "berries",
+          1.3333333333333333
+        ],
+        [
+          "maple",
+          1
+        ]
+      ],
+      "carbs": 37.5,
+      "fat": 2.65,
+      "notes": "1 cup dry steel-cut oats (assumed 160 g), 1 1/3 cups blueberries, 1 tbsp maple syrup, 3 cups water. Assumes 4 cups finished oatmeal; measure actual yield. For the protein meal, add one scoop of the 18 g protein whey estimate per cup after cooking/reheating. Carbs and fat are estimated per cup, excluding whey.",
+      "steps": [
+        "Cook 1 cup dry steel-cut oats in 3 cups water.",
+        "Stir in 1 1/3 cups blueberries and 1 tbsp maple syrup. Measure finished volume and portion into cups.",
+        "For the protein meal, stir one scoop of whey powder into each cup after cooking or reheating, using a splash of cool water if needed."
+      ],
+      "source": "User-provided batch recipe; generic catalog ingredients and estimated cooked yield.",
+      "freeze": true,
+      "group": "Oatmeal"
     }
   ],
   "meals": [
@@ -3083,6 +3129,21 @@
           1
         ]
       ]
+    },
+    {
+      "name": "Maple Blueberry Protein Steel-Cut Oatmeal",
+      "items": [
+        [
+          "oat-blueberry-four-cup",
+          1
+        ],
+        [
+          "whey-18g-protein-estimate",
+          1
+        ]
+      ],
+      "carbs": 40.5,
+      "fat": 4.7
     }
   ]
 }
